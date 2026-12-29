@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #faf9f7;
+    color: #18181b;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: #e6e4df;
+  }
+
+  /* Slightly larger, clearer user input fields across the entire app */
+  input[type="text"],
+  input[type="email"],
+  input[type="search"],
+  input[type="url"],
+  input[type="number"],
+  select {
+    min-height: 40px;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    border-color: #d4d1ca;
+  }
+
+  textarea {
+    min-height: 88px;
+    padding: 0.65rem 0.85rem;
+    border-color: #d4d1ca;
+  }
+
+  input[type="text"]:focus,
+  textarea:focus,
+  select:focus {
+    outline: none;
+    border-color: #2747b0;
+    box-shadow: 0 0 0 2px rgba(39, 71, 176, 0.12);
+  }
+}
+
+/* Crisp subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d1ca;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b8b4ab;
+}
+
+/* Publication-grade PDF export styles */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #18181b !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-full {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+}

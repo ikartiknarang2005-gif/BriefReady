@@ -1,0 +1,2291 @@
+{
+  "workspaceName": "BriefReady Workspace",
+  "projects": [
+    {
+      "id": "proj-26d16618",
+      "name": "Northstar Clinic — Patient Booking Portal",
+      "originalRequest": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception. It should be super fast on mobile and really easy for our receptionists to block off holiday times.\n\nPatients should get automated reminders and pay deposits using whatever payment methods are popular nowadays. We also need real-time sync with our legacy desktop clinic software (no API docs yet) and maybe a native iOS/Android app with video telehealth later or at launch if it doesn't add much cost.\n\nHard deadline to launch in 5 weeks ahead of our new clinic branch opening, and budget is lean—ideally around £12k. GDPR compliance matters a lot, though we haven't drafted our privacy notice yet.",
+      "optionalDomain": "Healthcare / Appointment Booking",
+      "optionalAudience": "Outpatients aged 18–75 booking specialist consultations",
+      "optionalBusinessContext": "Private clinic replacing phone-based scheduling with self-service online booking.",
+      "optionalMarket": "United Kingdom",
+      "stage": "understand",
+      "analysisMode": "demonstration",
+      "lastAnalysedAt": "2026-12-29T23:04:45.928Z",
+      "createdAt": "2026-12-29T23:04:45.928Z",
+      "updatedAt": "2026-12-29T23:04:46.020Z",
+      "understanding": {
+        "domain": "Healthcare / Appointment Booking",
+        "statedObjective": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception.",
+        "targetAudience": "Outpatients aged 18–75 booking specialist consultations",
+        "stakeholders": [
+          "Request author (Primary stakeholder)",
+          "Project delivery team"
+        ],
+        "explicitConstraints": [
+          "We also need real-time sync with our legacy desktop…",
+          "Hard deadline to launch in 5 weeks ahead of…",
+          "GDPR compliance matters a lot, though we haven't drafted…"
+        ],
+        "knownDeliverables": [
+          "Patients should get automated reminders and pay deposits using…"
+        ],
+        "unestablishedInfo": [
+          "Measurable success criteria / KPIs",
+          "Content, copywriting & brand asset readiness",
+          "Post-launch maintenance & ownership"
+        ],
+        "explicitVsInterpretation": [
+          {
+            "statement": "We want a clean, modern online booking portal so…",
+            "type": "Provisional interpretation",
+            "sourceExcerpt": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception.",
+            "note": "Contains subjective or open-ended wording that allows multiple reasonable interpretations."
+          },
+          {
+            "statement": "It should be super fast on mobile and really…",
+            "type": "Provisional interpretation",
+            "sourceExcerpt": "It should be super fast on mobile and really easy for our receptionists to block off holiday times.",
+            "note": "Contains subjective or open-ended wording that allows multiple reasonable interpretations."
+          },
+          {
+            "statement": "Patients should get automated reminders and pay deposits using…",
+            "type": "Provisional interpretation",
+            "sourceExcerpt": "Patients should get automated reminders and pay deposits using whatever payment methods are popular nowadays.",
+            "note": "References a capability or dependency where key technical/operational details are absent."
+          }
+        ],
+        "summaryNarrative": "Deterministic analysis extracted 6 requirements, 5 ambiguities, 3 missing information areas, and 1 potential contradiction(s) from the original request. Review items in Understand and resolve high-priority questions in Clarify before treating this brief as approved."
+      },
+      "requirements": [
+        {
+          "id": "req-d2d6ddd9",
+          "projectId": "proj-26d16618",
+          "code": "REQ-001",
+          "title": "We want a clean, modern online booking portal so…",
+          "description": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception.",
+          "sourceQuote": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception.",
+          "category": "Design and UX",
+          "status": "Ambiguous",
+          "priority": {
+            "aiSuggested": "Medium",
+            "effective": "Medium",
+            "basis": "Important for complete project delivery; can be refined alongside primary blockers.",
+            "factors": {
+              "scopeEffect": "Moderate scope impact.",
+              "technicalDependency": "No confirmed hard blocker identified yet.",
+              "timelineImpact": "Affects delivery estimate if clarified late.",
+              "businessImportance": "Requires stakeholder confirmation.",
+              "costImplication": "Standard delivery cost profile.",
+              "blocksOtherWork": false
+            }
+          },
+          "explanation": "Contains subjective or open-ended wording that allows multiple reasonable interpretations.",
+          "dependencies": [],
+          "potentialImpact": "Important for complete project delivery; can be refined alongside primary blockers.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-29T23:04:45.928Z",
+          "updatedAt": "2026-12-29T23:04:45.928Z"
+        },
+        {
+          "id": "req-12d884dd",
+          "projectId": "proj-26d16618",
+          "code": "REQ-002",
+          "title": "It should be super fast on mobile and really…",
+          "description": "It should be super fast on mobile and really easy for our receptionists to block off holiday times.",
+          "sourceQuote": "It should be super fast on mobile and really easy for our receptionists to block off holiday times.",
+          "category": "Non-functional",
+          "status": "Ambiguous",
+          "priority": {
+            "aiSuggested": "Medium",
+            "effective": "Medium",
+            "basis": "Important for complete project delivery; can be refined alongside primary blockers.",
+            "factors": {
+              "scopeEffect": "Moderate scope impact.",
+              "technicalDependency": "No confirmed hard blocker identified yet.",
+              "timelineImpact": "Affects delivery estimate if clarified late.",
+              "businessImportance": "Requires stakeholder confirmation.",
+              "costImplication": "Standard delivery cost profile.",
+              "blocksOtherWork": false
+            }
+          },
+          "explanation": "Contains subjective or open-ended wording that allows multiple reasonable interpretations.",
+          "dependencies": [],
+          "potentialImpact": "Important for complete project delivery; can be refined alongside primary blockers.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-29T23:04:45.928Z",
+          "updatedAt": "2026-12-29T23:04:45.928Z"
+        },
+        {
+          "id": "req-eb65064e",
+          "projectId": "proj-26d16618",
+          "code": "REQ-003",
+          "title": "Patients should get automated reminders and pay deposits using…",
+          "description": "Patients should get automated reminders and pay deposits using whatever payment methods are popular nowadays.",
+          "sourceQuote": "Patients should get automated reminders and pay deposits using whatever payment methods are popular nowadays.",
+          "category": "Functional",
+          "status": "Missing information",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Functional item with unresolved uncertainty that blocks architecture, estimation, or delivery scheduling.",
+            "factors": {
+              "scopeEffect": "Moderate scope impact.",
+              "technicalDependency": "Likely blocks downstream engineering tasks.",
+              "timelineImpact": "Affects delivery estimate if clarified late.",
+              "businessImportance": "Requires stakeholder confirmation.",
+              "costImplication": "Standard delivery cost profile.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "References a capability or dependency where key technical/operational details are absent.",
+          "dependencies": [],
+          "potentialImpact": "Functional item with unresolved uncertainty that blocks architecture, estimation, or delivery scheduling.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-29T23:04:45.928Z",
+          "updatedAt": "2026-12-29T23:04:45.928Z"
+        },
+        {
+          "id": "req-8f1459dd",
+          "projectId": "proj-26d16618",
+          "code": "REQ-004",
+          "title": "We also need real-time sync with our legacy desktop…",
+          "description": "We also need real-time sync with our legacy desktop clinic software (no API docs yet) and maybe a native iOS/Android app with video telehealth later or at launch if it doesn't add much cost.",
+          "sourceQuote": "We also need real-time sync with our legacy desktop clinic software (no API docs yet) and maybe a native iOS/Android app with video telehealth later or at launch if it doesn't add much cost.",
+          "category": "Timeline",
+          "status": "Contradictory",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Timeline item with unresolved uncertainty that blocks architecture, estimation, or delivery scheduling.",
+            "factors": {
+              "scopeEffect": "Moderate scope impact.",
+              "technicalDependency": "Likely blocks downstream engineering tasks.",
+              "timelineImpact": "Directly governs launch target.",
+              "businessImportance": "Requires stakeholder confirmation.",
+              "costImplication": "High potential cost implication.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "References a capability or dependency where key technical/operational details are absent.",
+          "dependencies": [],
+          "potentialImpact": "Timeline item with unresolved uncertainty that blocks architecture, estimation, or delivery scheduling.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-29T23:04:45.928Z",
+          "updatedAt": "2026-12-29T23:04:45.928Z"
+        },
+        {
+          "id": "req-e2610449",
+          "projectId": "proj-26d16618",
+          "code": "REQ-005",
+          "title": "Hard deadline to launch in 5 weeks ahead of…",
+          "description": "Hard deadline to launch in 5 weeks ahead of our new clinic branch opening, and budget is lean—ideally around £12k.",
+          "sourceQuote": "Hard deadline to launch in 5 weeks ahead of our new clinic branch opening, and budget is lean—ideally around £12k.",
+          "category": "Timeline",
+          "status": "Ambiguous",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Timeline item with unresolved uncertainty that blocks architecture, estimation, or delivery scheduling.",
+            "factors": {
+              "scopeEffect": "Moderate scope impact.",
+              "technicalDependency": "Likely blocks downstream engineering tasks.",
+              "timelineImpact": "Directly governs launch target.",
+              "businessImportance": "Requires stakeholder confirmation.",
+              "costImplication": "Standard delivery cost profile.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "Contains subjective or open-ended wording that allows multiple reasonable interpretations.",
+          "dependencies": [],
+          "potentialImpact": "Timeline item with unresolved uncertainty that blocks architecture, estimation, or delivery scheduling.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-29T23:04:45.928Z",
+          "updatedAt": "2026-12-29T23:04:45.928Z"
+        },
+        {
+          "id": "req-e8b438b4",
+          "projectId": "proj-26d16618",
+          "code": "REQ-006",
+          "title": "GDPR compliance matters a lot, though we haven't drafted…",
+          "description": "GDPR compliance matters a lot, though we haven't drafted our privacy notice yet.",
+          "sourceQuote": "GDPR compliance matters a lot, though we haven't drafted our privacy notice yet.",
+          "category": "Business requirement",
+          "status": "Explicitly stated",
+          "priority": {
+            "aiSuggested": "High",
+            "effective": "High",
+            "basis": "Commercial constraint that shapes scope trade-offs across the project.",
+            "factors": {
+              "scopeEffect": "Moderate scope impact.",
+              "technicalDependency": "Likely blocks downstream engineering tasks.",
+              "timelineImpact": "Affects delivery estimate if clarified late.",
+              "businessImportance": "Core stated client request.",
+              "costImplication": "Standard delivery cost profile.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "Extracted directly from the client request. Confirm acceptance criteria during validation.",
+          "dependencies": [
+            "REQ-001"
+          ],
+          "potentialImpact": "Commercial constraint that shapes scope trade-offs across the project.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-29T23:04:45.928Z",
+          "updatedAt": "2026-12-29T23:04:45.928Z"
+        }
+      ],
+      "ambiguities": [
+        {
+          "id": "amb-6c00f7d7",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-d2d6ddd9",
+          "originalSentence": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception.",
+          "whyAmbiguous": "visual design direction (\"clean\"): Aesthetic adjectives such as 'modern' or 'professional' mean different things to different stakeholders.",
+          "possibleInterpretations": [
+            "Minimalist editorial layout using existing brand assets.",
+            "Custom visual identity refresh, illustration system, and motion design."
+          ],
+          "informationNeeded": "Reference sites, brand guidelines, or approved style direction.",
+          "suggestedQuestion": "You mentioned \"clean\" — could you clarify reference sites, brand guidelines, or approved style direction.?",
+          "resolved": false
+        },
+        {
+          "id": "amb-6704ae22",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-12d884dd",
+          "originalSentence": "It should be super fast on mobile and really easy for our receptionists to block off holiday times.",
+          "whyAmbiguous": "performance / speed expectation (\"super fast\"): Relative speed words are subjective and cannot be tested without a measurable target.",
+          "possibleInterpretations": [
+            "Standard responsive performance (page load < 2.5s LCP on mobile 4G).",
+            "Sub-second or real-time streaming SLA requiring dedicated infrastructure."
+          ],
+          "informationNeeded": "Measurable load time or latency target and peak traffic estimate.",
+          "suggestedQuestion": "You mentioned \"super fast\" — could you clarify measurable load time or latency target and peak traffic estimate.?",
+          "resolved": false
+        },
+        {
+          "id": "amb-c1fa1023",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-12d884dd",
+          "originalSentence": "It should be super fast on mobile and really easy for our receptionists to block off holiday times.",
+          "whyAmbiguous": "usability & UX expectation (\"easy\"): Without specifying which user journey, device priority, or measurable task flow, UX quality cannot be verified objectively.",
+          "possibleInterpretations": [
+            "Mobile-first checkout with guest checkout, clear navigation, and accessible contrast (WCAG AA).",
+            "Guided product discovery, personalized recommendations, and custom micro-interactions."
+          ],
+          "informationNeeded": "Priority device/audience, key conversion journey, and measurable UX acceptance criteria.",
+          "suggestedQuestion": "You mentioned \"easy\" — could you clarify priority device/audience, key conversion journey, and measurable ux acceptance criteria.?",
+          "resolved": false
+        },
+        {
+          "id": "amb-170af053",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-eb65064e",
+          "originalSentence": "Patients should get automated reminders and pay deposits using whatever payment methods are popular nowadays.",
+          "whyAmbiguous": "open-ended timing or non-committal scope (\"whatever\"): Leaves delivery dates, inclusion criteria, or feature boundaries undefined and unenforceable.",
+          "possibleInterpretations": [
+            "Fixed target launch date driving strict MVP scope reduction.",
+            "Flexible rollout allowing optional items to be deferred to Phase 2."
+          ],
+          "informationNeeded": "Exact target launch date (or milestone window) and firm Phase 1 scope boundary.",
+          "suggestedQuestion": "You mentioned \"whatever\" — could you clarify exact target launch date (or milestone window) and firm phase 1 scope boundary.?",
+          "resolved": false
+        },
+        {
+          "id": "amb-ea053f6f",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-e2610449",
+          "originalSentence": "Hard deadline to launch in 5 weeks ahead of our new clinic branch opening, and budget is lean—ideally around £12k.",
+          "whyAmbiguous": "budget expectation (\"lean\"): Indicates cost sensitivity without fixing a hard ceiling or contingency.",
+          "possibleInterpretations": [
+            "Prioritize off-the-shelf SaaS tools to keep build cost low.",
+            "Fixed upper budget cap requiring strict MVP scope cuts."
+          ],
+          "informationNeeded": "Approved budget range and ongoing monthly SaaS fee tolerance.",
+          "suggestedQuestion": "You mentioned \"lean\" — could you clarify approved budget range and ongoing monthly saas fee tolerance.?",
+          "resolved": false
+        }
+      ],
+      "missingItems": [
+        {
+          "id": "mis-96d82fe4",
+          "projectId": "proj-26d16618",
+          "topic": "Measurable success criteria / KPIs",
+          "type": "Decision not made",
+          "whyItMatters": "Without measurable outcomes, the team cannot verify whether the launched solution solves the business problem.",
+          "decisionNeeded": "Agree 2–3 launch success metrics (e.g., conversion rate, task completion, time saved).",
+          "priority": "High",
+          "resolved": false
+        },
+        {
+          "id": "mis-8c1a86b8",
+          "projectId": "proj-26d16618",
+          "topic": "Content, copywriting & brand asset readiness",
+          "type": "Not communicated",
+          "whyItMatters": "Late client content frequently delays staging QA even when engineering is on schedule.",
+          "decisionNeeded": "Confirm who is responsible for copy, imagery, and legal text — and by what date.",
+          "priority": "Medium",
+          "resolved": false
+        },
+        {
+          "id": "mis-0d33376e",
+          "projectId": "proj-26d16618",
+          "topic": "Post-launch maintenance & ownership",
+          "type": "Not communicated",
+          "whyItMatters": "Avoids disputes over bug fixes, updates, hosting ownership, and ongoing support after launch.",
+          "decisionNeeded": "Confirm who owns ongoing content updates, hosting accounts, and technical maintenance.",
+          "priority": "Medium",
+          "resolved": false
+        }
+      ],
+      "contradictions": [
+        {
+          "id": "con-44270ec2",
+          "projectId": "proj-26d16618",
+          "title": "Tight delivery constraint vs. high-complexity scope request",
+          "statementA": "Hard deadline to launch in 5 weeks ahead of our new clinic branch opening, and budget is lean—ideally around £12k.",
+          "sourceA": "Original client request",
+          "statementB": "We also need real-time sync with our legacy desktop clinic software (no API docs yet) and maybe a native iOS/Android app with video telehealth later or at launch if it doesn't add much cost.",
+          "sourceB": "Original client request",
+          "explanation": "A compressed launch window conflicts with high-uncertainty or multi-platform items (such as native apps, AR, or undocumented legacy integrations).",
+          "severity": "Critical",
+          "resolved": false
+        }
+      ],
+      "assumptions": [
+        {
+          "id": "ass-e3ccb024",
+          "projectId": "proj-26d16618",
+          "assumption": "Initial launch targets a single primary language unless otherwise confirmed.",
+          "whyItExists": "No explicit localization or multi-language requirement was identified in the request.",
+          "supportingSource": "Original client request (absence of localization terms)",
+          "consequenceIfIncorrect": "Adds translation management, locale routing, and QA effort.",
+          "validationQuestion": "Is a single language acceptable for launch, or are multiple languages required?",
+          "status": "Unvalidated"
+        },
+        {
+          "id": "ass-62bb5b03",
+          "projectId": "proj-26d16618",
+          "assumption": "Standard managed cloud/SaaS services are acceptable where they accelerate delivery.",
+          "whyItExists": "Request does not mandate self-hosted or strictly custom infrastructure.",
+          "supportingSource": "Original client request",
+          "consequenceIfIncorrect": "Strict self-hosting increases infrastructure setup, security hardening, and maintenance cost.",
+          "validationQuestion": "Are managed SaaS services approved, or do you have internal hosting restrictions?",
+          "status": "Unvalidated"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clr-3c0a1ec2",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-d2d6ddd9",
+          "question": "You mentioned \"clean\" — could you clarify reference sites, brand guidelines, or approved style direction.?",
+          "whyItMatters": "visual design direction (\"clean\"): Aesthetic adjectives such as 'modern' or 'professional' mean different things to different stakeholders.",
+          "priority": "High",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-29T23:04:45.928Z",
+              "note": "Generated from ambiguity analysis (deterministic mode).",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-e3875c92",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-12d884dd",
+          "question": "You mentioned \"super fast\" — could you clarify measurable load time or latency target and peak traffic estimate.?",
+          "whyItMatters": "performance / speed expectation (\"super fast\"): Relative speed words are subjective and cannot be tested without a measurable target.",
+          "priority": "High",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-29T23:04:45.928Z",
+              "note": "Generated from ambiguity analysis (deterministic mode).",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-0203a2fa",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-12d884dd",
+          "question": "You mentioned \"easy\" — could you clarify priority device/audience, key conversion journey, and measurable ux acceptance criteria.?",
+          "whyItMatters": "usability & UX expectation (\"easy\"): Without specifying which user journey, device priority, or measurable task flow, UX quality cannot be verified objectively.",
+          "priority": "High",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-29T23:04:45.928Z",
+              "note": "Generated from ambiguity analysis (deterministic mode).",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-d35c9de9",
+          "projectId": "proj-26d16618",
+          "requirementId": "req-eb65064e",
+          "question": "You mentioned \"whatever\" — could you clarify exact target launch date (or milestone window) and firm phase 1 scope boundary.?",
+          "whyItMatters": "open-ended timing or non-committal scope (\"whatever\"): Leaves delivery dates, inclusion criteria, or feature boundaries undefined and unenforceable.",
+          "priority": "High",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-29T23:04:45.928Z",
+              "note": "Generated from ambiguity analysis (deterministic mode).",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-073dbea4",
+          "projectId": "proj-26d16618",
+          "question": "Agree 2–3 launch success metrics (e.g., conversion rate, task completion, time saved).",
+          "whyItMatters": "Without measurable outcomes, the team cannot verify whether the launched solution solves the business problem.",
+          "priority": "High",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-29T23:04:45.928Z",
+              "note": "Generated from missing info: Measurable success criteria / KPIs.",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-1f946acf",
+          "projectId": "proj-26d16618",
+          "question": "Confirm who is responsible for copy, imagery, and legal text — and by what date.",
+          "whyItMatters": "Late client content frequently delays staging QA even when engineering is on schedule.",
+          "priority": "Medium",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-29T23:04:45.928Z",
+              "note": "Generated from missing info: Content, copywriting & brand asset readiness.",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-d30c57f1",
+          "projectId": "proj-26d16618",
+          "question": "Confirm who owns ongoing content updates, hosting accounts, and technical maintenance.",
+          "whyItMatters": "Avoids disputes over bug fixes, updates, hosting ownership, and ongoing support after launch.",
+          "priority": "Medium",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-29T23:04:45.928Z",
+              "note": "Generated from missing info: Post-launch maintenance & ownership.",
+              "actor": "System"
+            }
+          ]
+        }
+      ],
+      "stakeholderStatements": [],
+      "stakeholderConflicts": [],
+      "readinessScenarios": [
+        {
+          "id": "scn-78c0bea7",
+          "projectId": "proj-26d16618",
+          "scenario": "User submits incomplete or invalid data",
+          "category": "Error Handling",
+          "status": "Not addressed",
+          "assessment": "Form validation rules and recovery messaging are not explicitly documented.",
+          "supportingRequirementCodes": [],
+          "suggestedRequirementTitle": "Input validation & clear error feedback",
+          "suggestedRequirementDescription": "Provide inline field validation and helpful error messages without losing entered progress."
+        },
+        {
+          "id": "scn-fab591a8",
+          "projectId": "proj-26d16618",
+          "scenario": "Third-party service or integration is temporarily unavailable",
+          "category": "Reliability",
+          "status": "Requires clarification",
+          "assessment": "Fallback behaviour and retry logic are not yet defined.",
+          "supportingRequirementCodes": []
+        },
+        {
+          "id": "scn-f4526ea6",
+          "projectId": "proj-26d16618",
+          "scenario": "Unauthorized user attempts to access restricted data",
+          "category": "Security & Access",
+          "status": "Not addressed",
+          "assessment": "Roles, permissions, and authentication expectations should be confirmed.",
+          "supportingRequirementCodes": [],
+          "suggestedRequirementTitle": "Role-based access control (RBAC)",
+          "suggestedRequirementDescription": "Restrict administrative and sensitive actions to explicitly authorized stakeholder roles."
+        }
+      ],
+      "niche": {
+        "profile": {
+          "category": "Healthcare / Appointment Booking",
+          "subcategory": "Private clinic replacing phone-based scheduling with self-service online booking.",
+          "targetAudience": "Outpatients aged 18–75 booking specialist consultations",
+          "geographicalMarket": "United Kingdom",
+          "businessModel": "To be confirmed with client",
+          "mainObjective": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception."
+        },
+        "researchMode": "demonstration",
+        "researchDisclaimer": "Live web research API is not configured. Add TAVILY_API_KEY or SERPER_API_KEY on the server to retrieve live public market sources. Below entries are structural placeholders for planning.",
+        "lastResearchedAt": "2026-12-29T23:04:45.928Z",
+        "sources": [
+          {
+            "id": "src-49a9e166",
+            "name": "Configure live research provider to populate competitors",
+            "url": "https://example.com/configure-search-provider",
+            "status": "Unavailable",
+            "retrievedAt": "2026-12-29T23:04:45.928Z",
+            "isDemoData": true,
+            "summary": "No live web search was performed for this project because search credentials are not configured.",
+            "publicCapabilities": [],
+            "uxNotes": "Unavailable — live research not performed.",
+            "pricingModel": "Unavailable",
+            "customerComplaints": [],
+            "evidenceType": "Observed fact"
+          }
+        ],
+        "competitiveMatrix": [
+          {
+            "capability": "Core domain workflow clarity",
+            "category": "Common",
+            "notes": "Baseline expectation — validate against 3–5 real competitors once research is run.",
+            "evidenceType": "Interpretation",
+            "sourceNames": [
+              "Planning placeholder"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "opp-403064a9",
+            "title": "Validate top 3 customer pain points in niche",
+            "description": "Review verified customer feedback for competing products before finalizing optional Phase 1 features.",
+            "supportingEvidence": "No live market data attached yet.",
+            "targetAudience": "Outpatients aged 18–75 booking specialist consultations",
+            "potentialValue": "Prevents building low-impact features ahead of core differentiators.",
+            "needsValidation": "Requires live market research or direct customer interviews.",
+            "isDemoData": true
+          }
+        ],
+        "recommendations": [
+          {
+            "id": "rec-9df507ae",
+            "title": "Core stated workflow (MVP baseline)",
+            "bucket": "Essential market capabilities",
+            "description": "Deliver explicitly stated functional requirements first with clean error handling.",
+            "rationale": "Reduces launch risk and validates core value proposition.",
+            "tradeOffs": "Advanced differentiators wait until core flow is verified.",
+            "alignment": "High",
+            "complexity": "Medium",
+            "dependencies": [
+              "REQ-001",
+              "REQ-002"
+            ],
+            "decision": "Pending"
+          },
+          {
+            "id": "rec-13f12050",
+            "title": "Optional / speculative wish-list features",
+            "bucket": "Optional future features",
+            "description": "Move unconfirmed or 'maybe later' capabilities to a Phase 2 backlog.",
+            "rationale": "Protects budget and launch deadline.",
+            "tradeOffs": "Stakeholders must agree on phased rollout.",
+            "alignment": "Medium",
+            "complexity": "Low",
+            "dependencies": [],
+            "decision": "Pending"
+          }
+        ],
+        "scopeAlternatives": [
+          {
+            "id": "scope-1d6f01cd",
+            "key": "lean-mvp",
+            "name": "A. Lean MVP",
+            "subtitle": "Minimum meaningful launch scope",
+            "proposedCapabilities": [
+              "We want a clean, modern online booking portal so…",
+              "It should be super fast on mobile and really…",
+              "Patients should get automated reminders and pay deposits using…"
+            ],
+            "excludedCapabilities": [
+              "Unconfirmed optional additions",
+              "Unverified third-party custom syncs"
+            ],
+            "expectedValue": "Fastest validated learning with minimal risk.",
+            "relativeComplexity": "Low",
+            "estimatedTimeline": "TBD after clarification",
+            "dependencies": [
+              "Confirmed priorities & assets"
+            ],
+            "potentialRisks": [
+              "May defer convenience features."
+            ],
+            "supportingEvidence": "Derived strictly from core stated requirements."
+          },
+          {
+            "id": "scope-722b057e",
+            "key": "market-aligned",
+            "name": "B. Market-Aligned Product",
+            "subtitle": "Balanced scope addressing key user expectations",
+            "recommended": true,
+            "proposedCapabilities": [
+              "We want a clean, modern online booking portal so…",
+              "It should be super fast on mobile and really…",
+              "Patients should get automated reminders and pay deposits using…",
+              "We also need real-time sync with our legacy desktop…",
+              "Hard deadline to launch in 5 weeks ahead of…",
+              "GDPR compliance matters a lot, though we haven't drafted…"
+            ],
+            "excludedCapabilities": [
+              "High-cost speculative items lacking ROI evidence"
+            ],
+            "expectedValue": "Strong user confidence and operational readiness.",
+            "relativeComplexity": "Medium",
+            "estimatedTimeline": "TBD after clarification",
+            "dependencies": [
+              "Clarify open questions & integrations"
+            ],
+            "potentialRisks": [
+              "Sensitive to late scope additions."
+            ],
+            "supportingEvidence": "Balances explicit request with readiness gaps."
+          },
+          {
+            "id": "scope-3a1d06c5",
+            "key": "differentiated",
+            "name": "C. Differentiated Product",
+            "subtitle": "Expanded scope with validated niche opportunities",
+            "proposedCapabilities": [
+              "We want a clean, modern online booking portal so…",
+              "It should be super fast on mobile and really…",
+              "Patients should get automated reminders and pay deposits using…",
+              "We also need real-time sync with our legacy desktop…",
+              "Hard deadline to launch in 5 weeks ahead of…",
+              "GDPR compliance matters a lot, though we haven't drafted…",
+              "Selected differentiation enhancements (post-research)"
+            ],
+            "excludedCapabilities": [
+              "None pending executive prioritization"
+            ],
+            "expectedValue": "Highest competitive distinction if budget and timeline allow.",
+            "relativeComplexity": "High",
+            "estimatedTimeline": "Extended multi-phase roadmap",
+            "dependencies": [
+              "Live competitor validation & expanded budget"
+            ],
+            "potentialRisks": [
+              "Highest schedule and cost overrun risk."
+            ],
+            "supportingEvidence": "Requires explicit stakeholder sign-off."
+          }
+        ],
+        "selectedScopeKey": "market-aligned"
+      },
+      "scopeChanges": [],
+      "activity": [
+        {
+          "id": "act-c3ce2ccd",
+          "projectId": "proj-26d16618",
+          "timestamp": "2026-12-29T23:04:45.928Z",
+          "action": "Project analysed",
+          "detail": "Extracted 6 requirements, 5 ambiguities, 3 missing items, and 1 contradiction(s) using deterministic mode.",
+          "category": "analysis"
+        }
+      ],
+      "finalBrief": {
+        "id": "brief-31d3eaff",
+        "projectId": "proj-26d16618",
+        "version": 1,
+        "updatedAt": "2026-12-29T23:04:45.928Z",
+        "sections": [
+          {
+            "id": "sec-overview",
+            "order": 1,
+            "title": "1. Project Overview",
+            "bucket": "general",
+            "content": "Deterministic analysis extracted 6 requirements, 5 ambiguities, 3 missing information areas, and 1 potential contradiction(s) from the original request. Review items in Understand and resolve high-priority questions in Clarify before treating this brief as approved."
+          },
+          {
+            "id": "sec-objective",
+            "order": 2,
+            "title": "2. Business & Project Objective",
+            "bucket": "general",
+            "content": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception."
+          },
+          {
+            "id": "sec-audience",
+            "order": 3,
+            "title": "3. Target Audience",
+            "bucket": "general",
+            "content": "Outpatients aged 18–75 booking specialist consultations"
+          },
+          {
+            "id": "sec-scope",
+            "order": 4,
+            "title": "4. Project Scope",
+            "bucket": "general",
+            "content": "Selected scope direction: B. Market-Aligned Product\n\nConfirmed & explicitly stated items: 1\nProvisional interpretations: 0\nUnresolved items pending clarification: 5\nExcluded / rejected items: 0"
+          },
+          {
+            "id": "sec-functional",
+            "order": 5,
+            "title": "5. Confirmed Functional Requirements",
+            "bucket": "confirmed",
+            "content": "No functional requirements are confirmed yet. Pending clarification in Clarify workspace."
+          },
+          {
+            "id": "sec-nonfunctional",
+            "order": 6,
+            "title": "6. Confirmed Non-Functional Requirements",
+            "bucket": "confirmed",
+            "content": "No non-functional requirements confirmed yet (performance, security, accessibility targets still need agreement)."
+          },
+          {
+            "id": "sec-deliverables",
+            "order": 7,
+            "title": "7. Deliverables",
+            "bucket": "confirmed",
+            "content": "• Patients should get automated reminders and pay deposits using…"
+          },
+          {
+            "id": "sec-design",
+            "order": 8,
+            "title": "8. Design & UX Expectations",
+            "bucket": "confirmed",
+            "content": "Design and UX guidelines are pending client brand asset confirmation."
+          },
+          {
+            "id": "sec-tech",
+            "order": 9,
+            "title": "9. Technical Constraints & Integrations",
+            "bucket": "confirmed",
+            "content": "• We also need real-time sync with our legacy desktop…\n• Hard deadline to launch in 5 weeks ahead of…\n• GDPR compliance matters a lot, though we haven't drafted…"
+          },
+          {
+            "id": "sec-stakeholders",
+            "order": 10,
+            "title": "10. Stakeholder Responsibilities",
+            "bucket": "general",
+            "content": "• Request author (Primary stakeholder) — specific sign-off duties not yet assigned.\n• Project delivery team — specific sign-off duties not yet assigned."
+          },
+          {
+            "id": "sec-dependencies",
+            "order": 11,
+            "title": "11. Dependencies",
+            "bucket": "general",
+            "content": "• [REQ-006] GDPR compliance matters a lot, though we haven't drafted… depends on: REQ-001"
+          },
+          {
+            "id": "sec-acceptance",
+            "order": 12,
+            "title": "12. Acceptance Criteria",
+            "bucket": "confirmed",
+            "content": "Acceptance criteria have not yet been formally established for confirmed requirements."
+          },
+          {
+            "id": "sec-assumptions",
+            "order": 13,
+            "title": "13. Important Assumptions & Provisional Items",
+            "bucket": "provisional",
+            "content": "• [Assumption · Unvalidated] Initial launch targets a single primary language unless otherwise confirmed. — If incorrect: Adds translation management, locale routing, and QA effort.\n\n• [Assumption · Unvalidated] Standard managed cloud/SaaS services are acceptable where they accelerate delivery. — If incorrect: Strict self-hosting increases infrastructure setup, security hardening, and maintenance cost."
+          },
+          {
+            "id": "sec-outstanding",
+            "order": 14,
+            "title": "14. Outstanding Questions & Unresolved Decisions",
+            "bucket": "unresolved",
+            "content": "• [Unresolved · REQ-001 · Ambiguous] We want a clean, modern online booking portal so… — Contains subjective or open-ended wording that allows multiple reasonable interpretations.\n\n• [Unresolved · REQ-002 · Ambiguous] It should be super fast on mobile and really… — Contains subjective or open-ended wording that allows multiple reasonable interpretations.\n\n• [Unresolved · REQ-003 · Missing information] Patients should get automated reminders and pay deposits using… — References a capability or dependency where key technical/operational details are absent.\n\n• [Unresolved · REQ-004 · Contradictory] We also need real-time sync with our legacy desktop… — References a capability or dependency where key technical/operational details are absent.\n\n• [Unresolved · REQ-005 · Ambiguous] Hard deadline to launch in 5 weeks ahead of… — Contains subjective or open-ended wording that allows multiple reasonable interpretations.\n\n• [Question · High] You mentioned \"clean\" — could you clarify reference sites, brand guidelines, or approved style direction.?\n\n• [Question · High] You mentioned \"super fast\" — could you clarify measurable load time or latency target and peak traffic estimate.?\n\n• [Question · High] You mentioned \"easy\" — could you clarify priority device/audience, key conversion journey, and measurable ux acceptance criteria.?\n\n• [Question · High] You mentioned \"whatever\" — could you clarify exact target launch date (or milestone window) and firm phase 1 scope boundary.?\n\n• [Question · High] Agree 2–3 launch success metrics (e.g., conversion rate, task completion, time saved).\n\n• [Question · Medium] Confirm who is responsible for copy, imagery, and legal text — and by what date.\n\n• [Question · Medium] Confirm who owns ongoing content updates, hosting accounts, and technical maintenance."
+          },
+          {
+            "id": "sec-exclusions",
+            "order": 15,
+            "title": "15. Exclusions & Deferred Features",
+            "bucket": "excluded",
+            "content": "No explicitly excluded or deferred items recorded."
+          },
+          {
+            "id": "sec-history",
+            "order": 16,
+            "title": "16. Relevant Decisions & History",
+            "bucket": "general",
+            "content": "No client decisions or scope change determinations recorded yet."
+          }
+        ],
+        "deliverablesChecklist": [
+          {
+            "id": "del-req-001",
+            "title": "We want a clean, modern online booking portal so…",
+            "status": "To be confirmed",
+            "completed": false,
+            "linkedRequirementCode": "REQ-001",
+            "sourceQuote": "We want a clean, modern online booking portal so patients can book and reschedule appointments with our 8 specialists without calling reception.",
+            "note": "Linked requirement is currently \"Ambiguous\". Confirm before starting delivery."
+          },
+          {
+            "id": "del-req-002",
+            "title": "It should be super fast on mobile and really…",
+            "status": "To be confirmed",
+            "completed": false,
+            "linkedRequirementCode": "REQ-002",
+            "sourceQuote": "It should be super fast on mobile and really easy for our receptionists to block off holiday times.",
+            "note": "Linked requirement is currently \"Ambiguous\". Confirm before starting delivery."
+          },
+          {
+            "id": "del-req-003",
+            "title": "Patients should get automated reminders and pay deposits using…",
+            "status": "To be confirmed",
+            "completed": false,
+            "linkedRequirementCode": "REQ-003",
+            "sourceQuote": "Patients should get automated reminders and pay deposits using whatever payment methods are popular nowadays.",
+            "note": "Linked requirement is currently \"Missing information\". Confirm before starting delivery."
+          }
+        ]
+      },
+      "validationReport": {
+        "checkedAt": "2026-12-29T23:04:46.012Z",
+        "passed": true,
+        "traceabilityScore": 100,
+        "checks": [
+          {
+            "id": "chk-traceability",
+            "label": "Verbatim source traceability",
+            "passed": true,
+            "detail": "6/6 client-request requirements contain quotes verified verbatim in the original request (100%)."
+          },
+          {
+            "id": "chk-unique",
+            "label": "Unique requirement identifiers",
+            "passed": true,
+            "detail": "All requirement codes and IDs are unique."
+          },
+          {
+            "id": "chk-deps",
+            "label": "Dependency reference integrity",
+            "passed": true,
+            "detail": "All inter-requirement dependency links reference valid requirement codes."
+          },
+          {
+            "id": "chk-priority",
+            "label": "Priority justification coverage",
+            "passed": true,
+            "detail": "Every requirement includes an explicit rationale for its priority level."
+          },
+          {
+            "id": "chk-original",
+            "label": "Original client request preserved",
+            "passed": true,
+            "detail": "Original request preserved verbatim (743 chars)."
+          },
+          {
+            "id": "chk-brief-separation",
+            "label": "Brief confirmed vs. unresolved separation",
+            "passed": true,
+            "detail": "No unresolved requirements appear inside the Confirmed Functional Requirements section."
+          }
+        ]
+      }
+    },
+    {
+      "id": "proj-aurelia-botanicals",
+      "name": "Aurelia Botanicals — D2C Storefront",
+      "clientName": "Aurelia Botanicals Ltd.",
+      "optionalDomain": "E-commerce / Direct-to-Consumer Skincare",
+      "optionalAudience": "Eco-conscious consumers aged 25–45 in the UK and EU",
+      "optionalBusinessContext": "Transitioning from wholesale boutique stockists to direct online retail with repeat replenishment.",
+      "optionalMarket": "United Kingdom & Western Europe",
+      "stage": "clarify",
+      "analysisMode": "demonstration",
+      "lastAnalysedAt": "2026-12-20T09:30:00.000Z",
+      "createdAt": "2026-12-18T14:15:00.000Z",
+      "updatedAt": "2026-12-20T09:30:00.000Z",
+      "originalRequest": "Hi team,\n\nWe need a fresh, modern online store for Aurelia Botanicals to sell our skincare line directly to customers instead of relying only on boutiques. It should feel clean and trustworthy, load super fast on mobile, and be really easy for our small team to update products and prices without calling a developer every time.\n\nCustomers should be able to browse products by skin concern, see clear ingredients, read reviews, and buy quickly using whatever payment methods people expect nowadays. We also want a smooth subscription option for our top 5 cleansers and serums so customers can reorder monthly, and maybe a loyalty points thing later or at launch if it doesn't add much work.\n\nWe have a hard deadline to launch the entire platform in 6 weeks ahead of our spring campaign. At the same time, we want it tightly integrated in real time with our legacy warehouse ERP (no API docs yet, our ops guy manages it) plus native iOS and Android apps with push notifications and AR skin shade previews so we stand out.\n\nBudget needs to stay affordable and lean—around £18k total ideally, though our founder mentioned we shouldn't compromise on quality. Oh, and shipping should cover UK and EU automatically, with easy returns. We'll provide product photos soon.\n\nLet's move fast!\n— Maya, Head of Brand",
+      "understanding": {
+        "domain": "Direct-to-Consumer (D2C) E-commerce — Natural Skincare",
+        "statedObjective": "Launch a direct-to-consumer online retail storefront for Aurelia Botanicals to reduce dependency on wholesale boutique stockists and support recurring product sales ahead of the spring campaign.",
+        "targetAudience": "End consumers purchasing skincare online in the UK and EU (client brief notes eco-conscious adults 25–45 in project metadata).",
+        "stakeholders": [
+          "Maya (Head of Brand — request author)",
+          "Founder (referenced regarding quality expectations)",
+          "Operations Lead (manages legacy warehouse ERP)",
+          "Small internal content/merchandising team"
+        ],
+        "explicitConstraints": [
+          "Requested launch timeline: 6 weeks (ahead of spring campaign).",
+          "Indicated budget ceiling: ~£18,000 total (qualified as 'ideally').",
+          "Shipping geography: United Kingdom and European Union.",
+          "Non-technical team must manage products and pricing independently."
+        ],
+        "knownDeliverables": [
+          "Responsive web storefront (mobile-priority)",
+          "Product catalogue with skin concern filtering & ingredients",
+          "Checkout & payment processing",
+          "Subscription option for top 5 SKUs",
+          "Returns flow and automated UK/EU shipping calculation"
+        ],
+        "unestablishedInfo": [
+          "Which exact payment providers and local EU payment methods are required.",
+          "Legacy warehouse ERP technical specifications, API availability, or export options.",
+          "Whether native iOS/Android apps and AR previews are mandatory for launch or future phases.",
+          "EU VAT / IOSS compliance, customs duties handling, and specific courier carriers.",
+          "Product photography, copywriting readiness, and review migration source."
+        ],
+        "explicitVsInterpretation": [
+          {
+            "statement": "Sell skincare line directly to consumers in the UK and EU with a 6-week spring campaign target.",
+            "type": "Explicit fact",
+            "sourceExcerpt": "hard deadline to launch the entire platform in 6 weeks ahead of our spring campaign",
+            "note": "Directly stated by the client with a clear deadline."
+          },
+          {
+            "statement": "Monthly subscription replenishment for the top 5 cleansers and serums.",
+            "type": "Explicit fact",
+            "sourceExcerpt": "smooth subscription option for our top 5 cleansers and serums so customers can reorder monthly",
+            "note": "Specific product count and cadence provided, though pause/skip rules are unspecified."
+          },
+          {
+            "statement": "Shopify / headless commerce architecture may be suitable given the timeline and lean team.",
+            "type": "Provisional interpretation",
+            "sourceExcerpt": "really easy for our small team to update products and prices without calling a developer every time",
+            "note": "Platform choice has not been agreed; client did not name Shopify or any CMS."
+          },
+          {
+            "statement": "Loyalty program appears optional for phase 1.",
+            "type": "Provisional interpretation",
+            "sourceExcerpt": "maybe a loyalty points thing later or at launch if it doesn't add much work",
+            "note": "Requires formal sign-off on phase 1 inclusion vs deferral."
+          }
+        ],
+        "summaryNarrative": "Aurelia Botanicals is requesting a direct-to-consumer e-commerce platform to replace wholesale-only distribution within a 6-week window and an indicative £18k budget. While the core web storefront scope (product catalogue, mobile UX, reviews, subscriptions for 5 SKUs, UK/EU shipping, self-service CMS) is coherent, the request also introduces high-complexity additions (undocumented real-time legacy ERP integration, native iOS/Android apps, and AR skin previews) that directly conflict with the stated timeline and budget."
+      },
+      "requirements": [
+        {
+          "id": "req-1",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-001",
+          "title": "D2C web storefront & mobile-first catalogue",
+          "description": "Responsive online store allowing customers to browse skincare products by skin concern, view ingredient lists, and read customer reviews.",
+          "sourceQuote": "browse products by skin concern, see clear ingredients, read reviews",
+          "category": "Functional",
+          "status": "Explicitly stated",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Core revenue-generating capability; catalogue structure drives UX, CMS schema, and checkout flow.",
+            "factors": {
+              "scopeEffect": "Defines foundational storefront structure.",
+              "technicalDependency": "Blocks product data modeling and search/filtering.",
+              "timelineImpact": "Required on critical path for spring campaign.",
+              "businessImportance": "Directly enables D2C sales transition.",
+              "costImplication": "Core portion of baseline build.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "Clearly requested by the client. Exact taxonomy for skin concerns and review source (new vs imported) still need confirmation.",
+          "dependencies": [],
+          "potentialImpact": "Changes to catalogue taxonomy affect navigation, filtering, and SEO URLs.",
+          "acceptanceCriteria": [
+            "Shoppers can filter products by at least one skin concern tag.",
+            "Each product page displays full ingredient list and customer reviews."
+          ],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-2",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-002",
+          "title": "Self-service product & pricing management",
+          "description": "Non-technical admin interface enabling the internal team to create/update products, imagery, and pricing without developer intervention.",
+          "sourceQuote": "really easy for our small team to update products and prices without calling a developer every time",
+          "category": "Non-functional",
+          "status": "Confirmed",
+          "priority": {
+            "aiSuggested": "High",
+            "userConfirmed": "High",
+            "effective": "High",
+            "basis": "Directly dictates platform/CMS selection and ongoing operational independence.",
+            "factors": {
+              "scopeEffect": "Favours established commerce CMS over bespoke backend.",
+              "technicalDependency": "Influences platform architecture.",
+              "timelineImpact": "Reduces custom admin build time if off-the-shelf.",
+              "businessImportance": "Essential for lean team day-to-day operations.",
+              "costImplication": "High cost impact if built custom vs SaaS.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "Confirmed during initial scoping call: client team will have 2 editors updating prices, promos, and stock weekly.",
+          "dependencies": [],
+          "potentialImpact": "Determines whether SaaS commerce admin or headless CMS is selected.",
+          "acceptanceCriteria": [
+            "Internal editor can update product price and description in under 2 minutes without code changes."
+          ],
+          "stakeholderDecision": "Confirmed: SaaS admin preferred over bespoke CMS to keep team self-sufficient.",
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-3",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-003",
+          "title": "Multi-method checkout & payment processing",
+          "description": "Enable customers to pay using expected modern payment methods across UK and EU markets.",
+          "sourceQuote": "buy quickly using whatever payment methods people expect nowadays",
+          "category": "Functional",
+          "status": "Ambiguous",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Cannot complete order flow or EU conversion without explicit payment provider and method selection.",
+            "factors": {
+              "scopeEffect": "Local EU methods (e.g., iDEAL, Klarna, Bancontact) affect checkout integration.",
+              "technicalDependency": "Blocks checkout, tax, and subscription billing integration.",
+              "timelineImpact": "Merchant account KYC approvals can take 1–3 weeks.",
+              "businessImportance": "Directly impacts checkout conversion and revenue.",
+              "costImplication": "Transaction fees and potential BNPL surcharges vary.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "'Whatever payment methods people expect nowadays' leaves card, Apple Pay/Google Pay, PayPal, BNPL (Klarna/Clearpay), and EU bank methods unspecified.",
+          "dependencies": [
+            "REQ-004"
+          ],
+          "potentialImpact": "Wrong choice increases EU cart abandonment or delays launch due to gateway compliance checks.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-4",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-004",
+          "title": "Monthly replenishment subscriptions (top 5 SKUs)",
+          "description": "Allow customers to subscribe for monthly automatic reorder of the top 5 cleansers and serums.",
+          "sourceQuote": "smooth subscription option for our top 5 cleansers and serums so customers can reorder monthly",
+          "category": "Functional",
+          "status": "Needs clarification",
+          "priority": {
+            "aiSuggested": "High",
+            "effective": "High",
+            "basis": "Introduces recurring billing rules, customer portal requirements, and payment provider compatibility constraints.",
+            "factors": {
+              "scopeEffect": "Requires subscription engine and self-service portal.",
+              "technicalDependency": "Depends on payment provider supporting tokenized recurring charges.",
+              "timelineImpact": "Moderate if using mature app; high if bespoke.",
+              "businessImportance": "Core driver of repeat customer lifetime value (LTV).",
+              "costImplication": "Monthly SaaS subscription app fees plus transaction costs.",
+              "blocksOtherWork": false
+            }
+          },
+          "explanation": "SKU count and monthly cadence are stated, but pause/skip/cancel rules, discount %, failed-payment dunning, and frequency flexibility are undefined.",
+          "dependencies": [
+            "REQ-003"
+          ],
+          "potentialImpact": "Missing cancellation/dunning rules create chargeback risk and customer support overhead.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-5",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-005",
+          "title": "Loyalty points program",
+          "description": "Optional loyalty points earning and redemption mechanism for repeat shoppers.",
+          "sourceQuote": "maybe a loyalty points thing later or at launch if it doesn't add much work",
+          "category": "Business requirement",
+          "status": "Needs clarification",
+          "priority": {
+            "aiSuggested": "Low",
+            "effective": "Low",
+            "basis": "Explicitly described by the client as optional ('later or at launch').",
+            "factors": {
+              "scopeEffect": "Adds rules engine, account UI, and liability tracking.",
+              "technicalDependency": "Depends on customer accounts and order completion events.",
+              "timelineImpact": "Adds 1–2 weeks if configured with proper QA.",
+              "businessImportance": "Secondary to core checkout and subscriptions.",
+              "costImplication": "Recurring loyalty app fee and reward margin cost.",
+              "blocksOtherWork": false
+            }
+          },
+          "explanation": "Client has not decided whether loyalty belongs in launch MVP or Phase 2.",
+          "dependencies": [
+            "REQ-001",
+            "REQ-003"
+          ],
+          "potentialImpact": "Deferring protects the 6-week launch target without blocking D2C revenue.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-6",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-006",
+          "title": "Real-time legacy warehouse ERP integration",
+          "description": "Live bi-directional sync between storefront orders/inventory and the internal warehouse ERP.",
+          "sourceQuote": "tightly integrated in real time with our legacy warehouse ERP (no API docs yet, our ops guy manages it)",
+          "category": "Dependency",
+          "status": "Contradictory",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Unverified legacy integration with zero API documentation cannot safely fit inside a 6-week / £18k total build.",
+            "factors": {
+              "scopeEffect": "Major custom middleware risk if ERP lacks REST/webhook APIs.",
+              "technicalDependency": "Blocks real-time inventory accuracy and automated fulfilment.",
+              "timelineImpact": "Discovery + integration alone typically takes 4–8 weeks.",
+              "businessImportance": "Important operationally, but interim CSV/batch sync may suffice.",
+              "costImplication": "Could exceed the entire £18k project budget alone.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "Conflicts with the 6-week launch deadline and £18k lean budget because no API documentation exists yet.",
+          "dependencies": [
+            "REQ-008"
+          ],
+          "potentialImpact": "Highest schedule and budget blowout risk in the entire project.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-7",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-007",
+          "title": "Native iOS & Android apps with AR skin shade previews",
+          "description": "Dedicated mobile applications with push notifications and augmented reality skin shade previewing.",
+          "sourceQuote": "native iOS and Android apps with push notifications and AR skin shade previews so we stand out",
+          "category": "Deliverable",
+          "status": "Contradictory",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Directly contradicts the 6-week timeline and £18k budget; AR development alone requires specialized CV/3D assets.",
+            "factors": {
+              "scopeEffect": "Multiplies engineering scope by 4–6× compared to responsive web.",
+              "technicalDependency": "Requires Apple/Google store approvals, 3D shade models, and mobile API.",
+              "timelineImpact": "Adds 3–6 months beyond the spring campaign.",
+              "businessImportance": "Differentiation desire, not required for initial D2C sales.",
+              "costImplication": "Typical cost £60k–£150k+ vs £18k indicated budget.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "Must be explicitly resolved with the founder and Maya: defer to Phase 2/3 or dramatically revise budget & timeline.",
+          "dependencies": [
+            "REQ-008"
+          ],
+          "potentialImpact": "Trying to include this guarantees missing the spring campaign deadline.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-8",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-008",
+          "title": "6-week spring campaign launch & £18k budget",
+          "description": "Deliver the agreed launch scope within 6 calendar weeks and an indicative £18,000 budget ceiling.",
+          "sourceQuote": "hard deadline to launch the entire platform in 6 weeks ahead of our spring campaign... around £18k total ideally",
+          "category": "Timeline",
+          "status": "Contradictory",
+          "priority": {
+            "aiSuggested": "Critical",
+            "effective": "Critical",
+            "basis": "Hard commercial constraint governing every scoping trade-off.",
+            "factors": {
+              "scopeEffect": "Forces strict prioritization to a focused web storefront.",
+              "technicalDependency": "Constrains integration and custom feature choices.",
+              "timelineImpact": "Fixed external campaign date.",
+              "businessImportance": "Missed campaign date forfeits launch marketing spend.",
+              "costImplication": "Hard budget ceiling flagged as 'ideally'.",
+              "blocksOtherWork": true
+            }
+          },
+          "explanation": "Conflict exists between the fixed 6-week / £18k ceiling and the simultaneous request for ERP real-time sync, native apps, and AR previews.",
+          "dependencies": [],
+          "potentialImpact": "Requires immediate scope boundary agreement before design or engineering begins.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-9",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-009",
+          "title": "Automated UK & EU shipping and returns workflow",
+          "description": "Calculate UK and EU shipping automatically at checkout and provide a customer-friendly returns process.",
+          "sourceQuote": "shipping should cover UK and EU automatically, with easy returns",
+          "category": "Functional",
+          "status": "Missing information",
+          "priority": {
+            "aiSuggested": "High",
+            "effective": "High",
+            "basis": "Cross-border UK→EU shipping triggers VAT/IOSS, customs duties, and carrier rate table requirements.",
+            "factors": {
+              "scopeEffect": "Requires tax/duty handling and return authorization workflow.",
+              "technicalDependency": "Depends on courier selection and ERP fulfilment process.",
+              "timelineImpact": "Tax registration/IOSS setup can delay EU launch.",
+              "businessImportance": "Mandatory to legally sell to EU customers.",
+              "costImplication": "Shipping subsidies and duty-paid (DDP) vs DAP affect margin.",
+              "blocksOtherWork": false
+            }
+          },
+          "explanation": "No courier, rate rules, free-shipping threshold, EU VAT/IOSS approach, or return window/cost policy have been provided.",
+          "dependencies": [
+            "REQ-006"
+          ],
+          "potentialImpact": "Unexpected customs fees at delivery cause high refusal rates and poor reviews.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "req-10",
+          "projectId": "proj-aurelia-botanicals",
+          "code": "REQ-010",
+          "title": "Client-supplied product photography & brand assets",
+          "description": "Aurelia Botanicals will provide final product photography for catalogue launch.",
+          "sourceQuote": "We'll provide product photos soon.",
+          "category": "Responsibility",
+          "status": "Needs clarification",
+          "priority": {
+            "aiSuggested": "Medium",
+            "effective": "Medium",
+            "basis": "Unspecified delivery date for imagery creates critical-path risk near launch QA.",
+            "factors": {
+              "scopeEffect": "No engineering scope expansion, but content readiness blocker.",
+              "technicalDependency": "Blocks final visual QA and mobile performance testing.",
+              "timelineImpact": "Late assets compress staging review inside a 6-week window.",
+              "businessImportance": "Skincare conversion depends heavily on imagery quality.",
+              "costImplication": "Delayed launch or temporary placeholders.",
+              "blocksOtherWork": false
+            }
+          },
+          "explanation": "'Soon' does not establish a firm delivery date, image format/aspect ratio, or whether copywriting and ingredient tables are ready.",
+          "dependencies": [
+            "REQ-001"
+          ],
+          "potentialImpact": "Could delay visual polish and spring campaign launch even if development finishes on time.",
+          "acceptanceCriteria": [],
+          "sourceOrigin": "client-request",
+          "createdAt": "2026-12-18T14:15:00.000Z",
+          "updatedAt": "2026-12-20T09:30:00.000Z"
+        }
+      ],
+      "ambiguities": [
+        {
+          "id": "amb-1",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-3",
+          "originalSentence": "buy quickly using whatever payment methods people expect nowadays",
+          "whyAmbiguous": "Customer expectations differ sharply between UK and EU markets (e.g., iDEAL in Netherlands, Bancontact in Belgium, Klarna BNPL, Apple Pay, PayPal).",
+          "possibleInterpretations": [
+            "Standard cards + Apple Pay / Google Pay only (lowest cost & fastest).",
+            "Cards + wallets + PayPal + BNPL (Klarna/Clearpay).",
+            "Full localized EU payment stack including iDEAL, Sofort, Bancontact, and SEPA."
+          ],
+          "informationNeeded": "Priority EU launch countries and whether BNPL / PayPal are required for launch.",
+          "suggestedQuestion": "Which payment methods must be available on day one across UK and EU orders (e.g., cards, Apple/Google Pay, PayPal, Klarna, iDEAL)?",
+          "resolved": false
+        },
+        {
+          "id": "amb-2",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-9",
+          "originalSentence": "shipping should cover UK and EU automatically, with easy returns",
+          "whyAmbiguous": "'Easy returns' and 'automatically' do not clarify who pays return postage, return window length, or whether EU customs duties are prepaid (DDP).",
+          "possibleInterpretations": [
+            "Flat-rate regional shipping with email-based manual return approval.",
+            "Live courier API rates, prepaid return portal, and automated DDP EU tax/duty calculation.",
+            "Tiered free-shipping thresholds with 30-day self-service returns for unopened items only."
+          ],
+          "informationNeeded": "Courier partners, VAT/IOSS registration status, DDP vs DAP duty policy, and return window rules.",
+          "suggestedQuestion": "Do you already have EU IOSS/VAT handling set up, and what should your return policy be (window, free vs paid return shipping, opened cosmetics)?",
+          "resolved": false
+        },
+        {
+          "id": "amb-3",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-10",
+          "originalSentence": "It should feel clean and trustworthy, load super fast on mobile... We'll provide product photos soon.",
+          "whyAmbiguous": "'Super fast', 'clean', and 'soon' are subjective terms without measurable targets or dates.",
+          "possibleInterpretations": [
+            "Target Google Core Web Vitals (LCP < 2.5s on mobile 4G) with photos delivered by end of Week 2.",
+            "Basic responsive layout tested on Wi-Fi with stock imagery used during development."
+          ],
+          "informationNeeded": "Agreed performance benchmark and firm asset handoff deadline.",
+          "suggestedQuestion": "By which exact date can your team deliver final product photography, ingredient lists, and brand guidelines?",
+          "resolved": false
+        }
+      ],
+      "missingItems": [
+        {
+          "id": "mis-1",
+          "projectId": "proj-aurelia-botanicals",
+          "topic": "Legacy warehouse ERP technical specification",
+          "type": "Requires investigation",
+          "whyItMatters": "Without knowing the ERP vendor, database, or API/CSV capability, integration effort cannot be accurately estimated.",
+          "decisionNeeded": "Schedule a 30-minute technical discovery with the Operations Lead to confirm API docs, webhook support, or interim CSV batch workflow.",
+          "priority": "Critical",
+          "resolved": false
+        },
+        {
+          "id": "mis-2",
+          "projectId": "proj-aurelia-botanicals",
+          "topic": "Subscription cancellation, pause, and discount rules",
+          "type": "Decision not made",
+          "whyItMatters": "Impacts subscription plugin setup, customer portal UX, and UK/EU consumer law compliance (auto-renewal notice).",
+          "decisionNeeded": "Define subscriber discount %, allowed pause/skip intervals, minimum commitment (if any), and failed-payment retry rules.",
+          "priority": "High",
+          "resolved": false
+        },
+        {
+          "id": "mis-3",
+          "projectId": "proj-aurelia-botanicals",
+          "topic": "Existing customer reviews & email list migration",
+          "type": "Not communicated",
+          "whyItMatters": "Determines whether historical boutique/social reviews or newsletter subscribers need migration before launch.",
+          "decisionNeeded": "Confirm if existing product reviews, customer records, or marketing consent lists exist and in what format.",
+          "priority": "Medium",
+          "resolved": false
+        },
+        {
+          "id": "mis-4",
+          "projectId": "proj-aurelia-botanicals",
+          "topic": "Multi-language & multi-currency expectations for EU",
+          "type": "Not communicated",
+          "whyItMatters": "English-only with GBP/EUR pricing is far simpler than full multi-language localization (FR/DE/ES).",
+          "decisionNeeded": "Confirm whether launch is English-only (GBP + EUR) or requires translated storefronts.",
+          "priority": "High",
+          "resolved": false
+        }
+      ],
+      "contradictions": [
+        {
+          "id": "con-1",
+          "projectId": "proj-aurelia-botanicals",
+          "title": "6-week / £18k target vs. native mobile apps, AR previews & undocumented ERP sync",
+          "statementA": "We have a hard deadline to launch the entire platform in 6 weeks ahead of our spring campaign... Budget needs to stay affordable and lean—around £18k total ideally.",
+          "sourceA": "Original request (Paragraph 4–5)",
+          "statementB": "tightly integrated in real time with our legacy warehouse ERP (no API docs yet)... plus native iOS and Android apps with push notifications and AR skin shade previews.",
+          "sourceB": "Original request (Paragraph 4)",
+          "explanation": "Native iOS/Android apps with AR previews and a custom undocumented real-time ERP integration typically require 4–6+ months and multiples of the stated £18k budget. All three cannot be safely delivered simultaneously within the stated constraints.",
+          "severity": "Critical",
+          "resolved": false
+        },
+        {
+          "id": "con-2",
+          "projectId": "proj-aurelia-botanicals",
+          "title": "Lean budget ceiling vs. 'do not compromise on quality'",
+          "statementA": "Budget needs to stay affordable and lean—around £18k total ideally",
+          "sourceA": "Original request (Paragraph 5)",
+          "statementB": "our founder mentioned we shouldn't compromise on quality.",
+          "sourceB": "Original request (Paragraph 5)",
+          "explanation": "Without agreeing which features are deferred to Phase 2, keeping cost near £18k while delivering bespoke quality across web, mobile apps, AR, and ERP is unachievable. Quality should be preserved by cutting scope breadth, not engineering rigour.",
+          "severity": "High",
+          "resolved": false
+        }
+      ],
+      "assumptions": [
+        {
+          "id": "ass-1",
+          "projectId": "proj-aurelia-botanicals",
+          "assumption": "A single English-language storefront supporting GBP and EUR will satisfy the initial EU launch.",
+          "whyItExists": "Request mentions UK & EU shipping without specifying localized languages (French, German, Dutch).",
+          "supportingSource": "Original request (Paragraph 5)",
+          "consequenceIfIncorrect": "Adding multi-language translation, legal pages, and localized SEO could add 2–3 weeks and translation costs.",
+          "validationQuestion": "For the spring launch, is English-only with GBP/EUR pricing acceptable, or which EU languages are mandatory?",
+          "status": "Unvalidated"
+        },
+        {
+          "id": "ass-2",
+          "projectId": "proj-aurelia-botanicals",
+          "assumption": "Batch CSV/SFTP order & inventory sync can act as an interim bridge if the legacy ERP lacks an API.",
+          "whyItExists": "Real-time ERP integration is requested with no API docs available yet.",
+          "supportingSource": "Original request (Paragraph 4)",
+          "consequenceIfIncorrect": "If the warehouse strictly requires real-time API dispatch on day one, launch must slip past 6 weeks.",
+          "validationQuestion": "Can operations fulfill orders via daily automated CSV export during the first 60–90 days while ERP integration is scoped?",
+          "status": "Unvalidated"
+        },
+        {
+          "id": "ass-3",
+          "projectId": "proj-aurelia-botanicals",
+          "assumption": "Standard SaaS commerce infrastructure (e.g., Shopify) is acceptable rather than a fully custom codebase.",
+          "whyItExists": "Client emphasizes ease of self-service editing, speed to market, and lean budget.",
+          "supportingSource": "Original request (Paragraph 2 & 5)",
+          "consequenceIfIncorrect": "A bespoke backend would exceed the £18k budget and 6-week timeline.",
+          "validationQuestion": "Are you comfortable using an established SaaS commerce platform (with monthly platform fees) to meet the 6-week deadline?",
+          "status": "Unvalidated"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clr-1",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-7",
+          "question": "To protect the 6-week spring campaign launch and ~£18k budget, can we launch with a mobile-first web storefront first and move native iOS/Android apps and AR skin previews to Phase 2?",
+          "whyItMatters": "Native apps and AR previews typically take 3–6 months and exceed the total budget on their own.",
+          "priority": "Critical",
+          "status": "Sent",
+          "decisionOptions": [
+            {
+              "id": "opt-web-first",
+              "label": "Web-first launch (Recommended for 6 weeks)",
+              "description": "Deliver a fast, mobile-first D2C web store now; plan native apps & AR for Phase 2 after validating demand.",
+              "benefits": [
+                "Protects spring campaign deadline",
+                "Fits within indicative £18k budget",
+                "Zero App Store review delay"
+              ],
+              "limitations": [
+                "No native push notifications on day one",
+                "No AR preview at launch"
+              ],
+              "costComplexity": "Low–Medium (£14k–£18k indicative)"
+            },
+            {
+              "id": "opt-pwa",
+              "label": "Web storefront + Progressive Web App basics",
+              "description": "Responsive web store with installable home-screen icon and email/SMS back-in-stock alerts instead of native apps.",
+              "benefits": [
+                "Single codebase",
+                "Fast launch",
+                "Captures mobile repeat shoppers"
+              ],
+              "limitations": [
+                "iOS push support requires user opt-in and home-screen install"
+              ],
+              "costComplexity": "Medium (£18k–£22k indicative)"
+            },
+            {
+              "id": "opt-full-native",
+              "label": "Include native iOS/Android + AR at launch",
+              "description": "Full multi-platform build with custom 3D/CV shade matching.",
+              "benefits": [
+                "Delivers every stated differentiation idea simultaneously"
+              ],
+              "limitations": [
+                "Requires extending launch by 3–5 months",
+                "Significantly exceeds £18k budget"
+              ],
+              "costComplexity": "Very High (£65k–£150k+ indicative)"
+            }
+          ],
+          "guidingQuestions": [
+            "Is the spring campaign date harder than having native apps at launch?",
+            "Do you already have 3D assets or shade calibration data for AR?"
+          ],
+          "sentAt": "2026-12-19T11:00:00.000Z",
+          "history": [
+            {
+              "timestamp": "2026-12-18T14:15:00.000Z",
+              "note": "Generated from Contradiction CON-1.",
+              "actor": "System"
+            },
+            {
+              "timestamp": "2026-12-19T11:00:00.000Z",
+              "note": "Sent to Maya & Founder for decision.",
+              "actor": "User"
+            }
+          ]
+        },
+        {
+          "id": "clr-2",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-6",
+          "question": "What system is your legacy warehouse ERP, and does your Operations Lead have any documentation or export capability (CSV, SFTP, API, webhook)?",
+          "whyItMatters": "Real-time integration without docs is the single highest schedule risk in the brief.",
+          "priority": "Critical",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-18T14:15:00.000Z",
+              "note": "Generated from Missing Info MIS-1 and REQ-006.",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-3",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-3",
+          "question": "Which payment methods must be live on day one for UK and EU shoppers?",
+          "whyItMatters": "Gateway selection affects checkout UX, EU conversion, subscription billing compatibility, and KYC approval lead time.",
+          "priority": "Critical",
+          "status": "Draft",
+          "decisionOptions": [
+            {
+              "id": "opt-pay-core",
+              "label": "Cards + Apple Pay / Google Pay",
+              "description": "Fastest setup with strong UK mobile conversion via Stripe / Shopify Payments.",
+              "benefits": [
+                "Minimal setup time",
+                "Native subscription support",
+                "Lowest processing fees"
+              ],
+              "limitations": [
+                "Excludes BNPL shoppers and local EU bank redirects"
+              ],
+              "costComplexity": "Low (standard gateway fees)"
+            },
+            {
+              "id": "opt-pay-eu",
+              "label": "Cards + Wallets + PayPal + iDEAL/Bancontact",
+              "description": "Covers mainstream UK and Northern/Western EU buyer preferences.",
+              "benefits": [
+                "Stronger EU checkout conversion",
+                "Familiar buyer trust signals"
+              ],
+              "limitations": [
+                "Requires merchant KYC per method",
+                "Verify recurring compatibility for iDEAL"
+              ],
+              "costComplexity": "Medium (1–2 extra setup days + varying fees)"
+            },
+            {
+              "id": "opt-pay-bnpl",
+              "label": "Full stack including BNPL (Klarna / Clearpay)",
+              "description": "Adds Buy Now Pay Later options alongside cards, wallets, and PayPal.",
+              "benefits": [
+                "May lift average order value for higher-priced serums"
+              ],
+              "limitations": [
+                "Higher merchant fees (~3.5–5%)",
+                "Separate compliance approval"
+              ],
+              "costComplexity": "Medium–High"
+            }
+          ],
+          "guidingQuestions": [
+            "Which EU countries do you expect most launch orders from?",
+            "Are BNPL options appropriate for your brand positioning?"
+          ],
+          "history": [
+            {
+              "timestamp": "2026-12-18T14:15:00.000Z",
+              "note": "Generated from Ambiguity AMB-1.",
+              "actor": "System"
+            }
+          ]
+        },
+        {
+          "id": "clr-4",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-2",
+          "question": "Who on your team will manage products and pricing after launch, and are you comfortable using an established SaaS commerce admin (e.g., Shopify) rather than a custom-built backend?",
+          "whyItMatters": "Determines architecture and preserves budget for customer-facing UX.",
+          "priority": "High",
+          "status": "Resolved",
+          "clientResponse": "Yes, two people from our brand team will manage products and prices weekly. A clean SaaS admin like Shopify is strongly preferred—we don't want to maintain custom software.",
+          "decisionOutcome": "Confirmed",
+          "answeredAt": "2026-12-19T16:40:00.000Z",
+          "history": [
+            {
+              "timestamp": "2026-12-18T14:15:00.000Z",
+              "note": "Created during initial analysis.",
+              "actor": "System"
+            },
+            {
+              "timestamp": "2026-12-19T16:40:00.000Z",
+              "note": "Client confirmed SaaS admin preference and 2 internal editors.",
+              "actor": "Client"
+            }
+          ]
+        },
+        {
+          "id": "clr-5",
+          "projectId": "proj-aurelia-botanicals",
+          "requirementId": "req-9",
+          "question": "Are you already registered for EU IOSS/VAT, and what return policy should customers see (e.g., 30-day returns, free vs customer-paid postage, unopened cosmetics)?",
+          "whyItMatters": "Affects legal checkout disclosures, courier setup, and EU customs delays.",
+          "priority": "High",
+          "status": "Draft",
+          "history": [
+            {
+              "timestamp": "2026-12-18T14:15:00.000Z",
+              "note": "Generated from Ambiguity AMB-2.",
+              "actor": "System"
+            }
+          ]
+        }
+      ],
+      "stakeholderStatements": [
+        {
+          "id": "st-1",
+          "projectId": "proj-aurelia-botanicals",
+          "stakeholderRole": "Business owner",
+          "stakeholderName": "Founder",
+          "topic": "Launch quality & differentiation",
+          "statement": "We shouldn't compromise on quality—native apps and AR shade previews are what will make us look like a category leader.",
+          "priorityClaim": "Critical",
+          "createdAt": "2026-12-18T14:15:00.000Z"
+        },
+        {
+          "id": "st-2",
+          "projectId": "proj-aurelia-botanicals",
+          "stakeholderRole": "Project manager",
+          "stakeholderName": "Maya (Head of Brand)",
+          "topic": "Launch deadline & budget",
+          "statement": "Spring campaign media spend is already locked in 6 weeks from now, and we want to stay near £18k total.",
+          "priorityClaim": "Critical",
+          "createdAt": "2026-12-18T14:15:00.000Z"
+        },
+        {
+          "id": "st-3",
+          "projectId": "proj-aurelia-botanicals",
+          "stakeholderRole": "Development team",
+          "stakeholderName": "Operations Lead",
+          "topic": "Warehouse ERP sync",
+          "statement": "Our legacy ERP has no public API documentation right now; exporting CSV batches daily is the only verified option without vendor consulting.",
+          "priorityClaim": "High",
+          "createdAt": "2026-12-20T09:30:00.000Z"
+        },
+        {
+          "id": "st-4",
+          "projectId": "proj-aurelia-botanicals",
+          "stakeholderRole": "Customer",
+          "stakeholderName": "Sample boutique shopper feedback",
+          "topic": "Replenishment & trust",
+          "statement": "I mainly want clear ingredient transparency, easy subscription pause/skip controls, and no surprise customs fees on EU delivery.",
+          "priorityClaim": "High",
+          "createdAt": "2026-12-20T09:30:00.000Z"
+        }
+      ],
+      "stakeholderConflicts": [
+        {
+          "id": "scf-1",
+          "projectId": "proj-aurelia-botanicals",
+          "topic": "Scope breadth vs. locked 6-week spring campaign",
+          "statementIds": [
+            "st-1",
+            "st-2"
+          ],
+          "conflictType": "Competing priority",
+          "summary": "The Founder prioritizes category-leading scope (native apps, AR), whereas the Head of Brand requires launching within 6 weeks and ~£18k to align with locked campaign spend.",
+          "decisionRequired": "Explicitly decide which stakeholder constraint takes precedence for Phase 1.",
+          "status": "Open"
+        },
+        {
+          "id": "scf-2",
+          "projectId": "proj-aurelia-botanicals",
+          "topic": "Real-time ERP expectation vs. verified warehouse capability",
+          "statementIds": [
+            "st-2",
+            "st-3"
+          ],
+          "conflictType": "Conflicting requirement",
+          "summary": "The original request asks for real-time ERP sync, while Operations indicates only CSV batch export is currently verified.",
+          "decisionRequired": "Agree whether daily CSV batch sync is acceptable for launch while ERP vendor API options are investigated.",
+          "status": "Open"
+        }
+      ],
+      "readinessScenarios": [
+        {
+          "id": "scn-1",
+          "projectId": "proj-aurelia-botanicals",
+          "scenario": "Payment succeeds",
+          "category": "Checkout & Billing",
+          "status": "Partially covered",
+          "assessment": "Order placement is covered in REQ-001/REQ-003, but confirmation email content, VAT invoice generation, and ERP order handoff timing are not yet specified.",
+          "supportingRequirementCodes": [
+            "REQ-001",
+            "REQ-003"
+          ]
+        },
+        {
+          "id": "scn-2",
+          "projectId": "proj-aurelia-botanicals",
+          "scenario": "Payment fails (card declined / 3DS abandoned / subscription renewal fails)",
+          "category": "Checkout & Billing",
+          "status": "Not addressed",
+          "assessment": "No retry logic, dunning email sequence, or grace period rules exist for failed initial or monthly subscription payments.",
+          "supportingRequirementCodes": [
+            "REQ-003",
+            "REQ-004"
+          ],
+          "suggestedRequirementTitle": "Failed payment recovery & subscription dunning rules",
+          "suggestedRequirementDescription": "Handle declined checkouts gracefully with clear messaging, and automatically retry failed monthly subscription charges with customer email notifications."
+        },
+        {
+          "id": "scn-3",
+          "projectId": "proj-aurelia-botanicals",
+          "scenario": "Product becomes unavailable / out of stock",
+          "category": "Inventory & Fulfilment",
+          "status": "Requires clarification",
+          "assessment": "Depends directly on unresolved REQ-006 (real-time ERP vs batch sync). Risk of overselling top 5 subscription SKUs if stock lags.",
+          "supportingRequirementCodes": [
+            "REQ-006",
+            "REQ-004"
+          ],
+          "suggestedRequirementTitle": "Out-of-stock handling & back-in-stock notifications",
+          "suggestedRequirementDescription": "Automatically mark unavailable variants out-of-stock, reserve inventory for upcoming subscriptions, and let shoppers join a restock alert list."
+        },
+        {
+          "id": "scn-4",
+          "projectId": "proj-aurelia-botanicals",
+          "scenario": "Customer requests a return or refund",
+          "category": "Post-purchase",
+          "status": "Requires clarification",
+          "assessment": "REQ-009 mentions 'easy returns' but lacks policy rules for opened skincare items, return shipping cost, and partial refunds.",
+          "supportingRequirementCodes": [
+            "REQ-009"
+          ]
+        },
+        {
+          "id": "scn-5",
+          "projectId": "proj-aurelia-botanicals",
+          "scenario": "Cross-border EU delivery is delayed or held at customs",
+          "category": "Inventory & Fulfilment",
+          "status": "Not addressed",
+          "assessment": "No tracking notification flow, customs-duty communication (DDP vs DAP), or carrier delay escalation procedure is documented.",
+          "supportingRequirementCodes": [
+            "REQ-009"
+          ],
+          "suggestedRequirementTitle": "Proactive shipping tracking & EU customs transparency",
+          "suggestedRequirementDescription": "Display duties/taxes clearly before payment and trigger automated dispatch/delay notifications using carrier tracking links."
+        },
+        {
+          "id": "scn-6",
+          "projectId": "proj-aurelia-botanicals",
+          "scenario": "Customer cancels or skips a monthly subscription",
+          "category": "Subscriptions",
+          "status": "Not addressed",
+          "assessment": "Monthly subscription is requested (REQ-004), but self-service pause/skip/cancel cutoff windows are completely unspecified.",
+          "supportingRequirementCodes": [
+            "REQ-004"
+          ],
+          "suggestedRequirementTitle": "Self-service subscription management portal",
+          "suggestedRequirementDescription": "Allow subscribers to pause, skip, swap cadence, update payment cards, or cancel at least 48 hours before renewal."
+        }
+      ],
+      "niche": {
+        "profile": {
+          "category": "E-commerce / Retail",
+          "subcategory": "Clean & Botanical Direct-to-Consumer Skincare",
+          "targetAudience": "Eco-conscious adults aged 25–45 in the UK & EU",
+          "geographicalMarket": "United Kingdom & Western Europe",
+          "businessModel": "D2C retail + replenishment subscriptions",
+          "mainObjective": "Shift sales direct, increase repeat LTV, and build ingredient-led trust."
+        },
+        "researchMode": "demonstration",
+        "researchDisclaimer": "Demonstration dataset — live web research API is not configured in this environment. Entries below illustrate how BriefReady structures competitive evidence and should not be cited as current live market research.",
+        "lastResearchedAt": "2026-12-20T09:30:00.000Z",
+        "sources": [
+          {
+            "id": "src-1",
+            "name": "Reference Brand A (Demo — UK Botanical D2C)",
+            "url": "https://example.com/demo/botanical-brand-a",
+            "status": "Available",
+            "retrievedAt": "2026-12-20T09:30:00.000Z",
+            "isDemoData": true,
+            "summary": "Clean botanical skincare brand focused on refillable cleansers and transparent ingredient glossaries.",
+            "publicCapabilities": [
+              "Skin-concern quiz",
+              "Ingredient glossary",
+              "Flexible subscribe & save (15% off)",
+              "DDP EU shipping banner"
+            ],
+            "uxNotes": "Mobile-first editorial product pages with sticky Add-to-Bag and ingredient accordions.",
+            "pricingModel": "Mid-premium (£24–£68), free shipping above £50, 15% subscription discount.",
+            "customerComplaints": [
+              "Occasional confusion pausing subscription before renewal email",
+              "Delayed EU courier tracking updates"
+            ],
+            "evidenceType": "Observed fact"
+          },
+          {
+            "id": "src-2",
+            "name": "Reference Brand B (Demo — Clinical D2C Skincare)",
+            "url": "https://example.com/demo/clinical-brand-b",
+            "status": "Available",
+            "retrievedAt": "2026-12-20T09:30:00.000Z",
+            "isDemoData": true,
+            "summary": "Routine-oriented storefront highlighting dermatologist-backed claims and verified review filters by skin type.",
+            "publicCapabilities": [
+              "Review filter by skin type & age",
+              "3-step routine builder",
+              "Apple Pay / Klarna checkout"
+            ],
+            "uxNotes": "Strong comparison tables between serums; very fast image loading.",
+            "pricingModel": "Accessible premium (£18–£54), bundle discounts up to 12%.",
+            "customerComplaints": [
+              "Out-of-stock hero serums with no clear restock ETA",
+              "Rigid return process for irritated skin"
+            ],
+            "evidenceType": "Public claim"
+          },
+          {
+            "id": "src-3",
+            "name": "Reference Brand C (Demo — Refillable Natural Skincare)",
+            "url": "https://example.com/demo/refill-brand-c",
+            "status": "Unavailable",
+            "retrievedAt": "2026-12-20T09:30:00.000Z",
+            "isDemoData": true,
+            "summary": "Automated retrieval example: source blocked crawler; manual analyst check required before treating capabilities as verified.",
+            "publicCapabilities": [],
+            "uxNotes": "Unavailable in demonstration crawl.",
+            "pricingModel": "Unavailable",
+            "customerComplaints": [],
+            "evidenceType": "Observed fact"
+          }
+        ],
+        "competitiveMatrix": [
+          {
+            "capability": "Mobile-first product pages with ingredient clarity",
+            "category": "Common",
+            "notes": "Table-stakes across reviewed D2C skincare brands.",
+            "evidenceType": "Observed fact",
+            "sourceNames": [
+              "Reference Brand A",
+              "Reference Brand B"
+            ]
+          },
+          {
+            "capability": "Subscribe & save with self-service skip/pause",
+            "category": "Common",
+            "notes": "Core expectation for cleansers and serums; friction on cancellation drives complaints.",
+            "evidenceType": "Observed fact",
+            "sourceNames": [
+              "Reference Brand A"
+            ]
+          },
+          {
+            "capability": "Review filtering by skin type / concern",
+            "category": "Distinctive",
+            "notes": "Helps uncertain first-time shoppers verify relevance without AR.",
+            "evidenceType": "Public claim",
+            "sourceNames": [
+              "Reference Brand B"
+            ]
+          },
+          {
+            "capability": "Unclear EU customs duties & slow tracking alerts",
+            "category": "Pain point",
+            "notes": "Repeated cross-border complaint creating preventable support tickets.",
+            "evidenceType": "Interpretation",
+            "sourceNames": [
+              "Reference Brand A"
+            ]
+          },
+          {
+            "capability": "Pre-renewal reminder email with 1-click skip",
+            "category": "Opportunity",
+            "notes": "Addresses subscription anxiety and reduces chargebacks.",
+            "evidenceType": "Recommendation",
+            "sourceNames": [
+              "Reference Brand A"
+            ]
+          }
+        ],
+        "opportunities": [
+          {
+            "id": "opp-1",
+            "title": "Low-friction subscription control with pre-renewal nudges",
+            "description": "Send a reminder 3 days before monthly billing with one-click Skip, Swap, or Pause.",
+            "supportingEvidence": "Recurring complaint in Reference Brand A demo dataset around unexpected renewals.",
+            "targetAudience": "Repeat cleanser and serum subscribers.",
+            "potentialValue": "Improves retention and lowers support tickets & chargebacks.",
+            "needsValidation": "Confirm whether the chosen subscription app supports tokenized 1-click email actions.",
+            "isDemoData": true
+          },
+          {
+            "id": "opp-2",
+            "title": "Transparent skin-concern review filtering (web alternative to AR)",
+            "description": "Let shoppers filter reviews by skin concern and climate instead of building expensive AR previews for launch.",
+            "supportingEvidence": "Reference Brand B highlights skin-type review filtering as a conversion aid.",
+            "targetAudience": "First-time D2C shoppers evaluating efficacy.",
+            "potentialValue": "Delivers higher trust at a fraction of native app + AR cost.",
+            "needsValidation": "Requires structured customer review collection after launch.",
+            "isDemoData": true
+          }
+        ],
+        "recommendations": [
+          {
+            "id": "rec-1",
+            "title": "Responsive mobile-first storefront with ingredient accordions",
+            "bucket": "Essential market capabilities",
+            "description": "Fast web storefront with clear ingredient lists, concern filters, and mobile checkout.",
+            "rationale": "Core expectation for D2C skincare and directly matches client objective.",
+            "tradeOffs": "Requires final product photos and structured ingredient copy early in Week 2.",
+            "alignment": "High",
+            "complexity": "Low",
+            "dependencies": [
+              "REQ-001",
+              "REQ-002"
+            ],
+            "decision": "Accepted"
+          },
+          {
+            "id": "rec-2",
+            "title": "Self-service subscription portal with 3-day reminder email",
+            "bucket": "High-value improvements",
+            "description": "Monthly replenishment for top 5 SKUs with easy skip/pause/cancel controls.",
+            "rationale": "Reduces subscription churn and addresses common competitor complaint.",
+            "tradeOffs": "Small recurring app fee (~£30–£80/mo).",
+            "alignment": "High",
+            "complexity": "Medium",
+            "dependencies": [
+              "REQ-003",
+              "REQ-004"
+            ],
+            "decision": "Pending"
+          },
+          {
+            "id": "rec-3",
+            "title": "Guided skin-concern filter & review tagging",
+            "bucket": "Differentiation opportunities",
+            "description": "Help first-time buyers pick products by concern using lightweight web UX and filtered reviews.",
+            "rationale": "Provides meaningful guidance at low cost compared with AR previews.",
+            "tradeOffs": "Needs curated concern mapping from brand team.",
+            "alignment": "High",
+            "complexity": "Low",
+            "dependencies": [
+              "REQ-001"
+            ],
+            "decision": "Pending"
+          },
+          {
+            "id": "rec-4",
+            "title": "Points-based loyalty program",
+            "bucket": "Optional future features",
+            "description": "Award points per order and redeem against future purchases.",
+            "rationale": "Useful retention layer once repeat traffic stabilizes post-launch.",
+            "tradeOffs": "Adds QA complexity and reward liability management during a tight 6-week window.",
+            "alignment": "Medium",
+            "complexity": "Medium",
+            "dependencies": [
+              "REQ-003"
+            ],
+            "decision": "Pending"
+          },
+          {
+            "id": "rec-5",
+            "title": "Native iOS/Android apps & AR skin shade previews (Launch Phase)",
+            "bucket": "Not recommended or deferred",
+            "description": "Defer custom mobile apps and AR previews until D2C web demand is proven.",
+            "rationale": "Severe mismatch with 6-week deadline and £18k indicative budget.",
+            "tradeOffs": "Delays founder's app vision, but protects spring campaign launch viability.",
+            "alignment": "Low",
+            "complexity": "High",
+            "dependencies": [
+              "REQ-007",
+              "REQ-008"
+            ],
+            "decision": "Pending"
+          }
+        ],
+        "scopeAlternatives": [
+          {
+            "id": "scope-lean",
+            "key": "lean-mvp",
+            "name": "A. Lean MVP",
+            "subtitle": "Minimum viable D2C launch within 6 weeks",
+            "proposedCapabilities": [
+              "Responsive web storefront (English, GBP + EUR)",
+              "Skin-concern filtering & ingredient accordions",
+              "Cards + Apple/Google Pay checkout",
+              "Daily CSV batch export to warehouse",
+              "Standard 30-day email return workflow"
+            ],
+            "excludedCapabilities": [
+              "Subscriptions",
+              "Loyalty program",
+              "Real-time ERP API",
+              "Native apps & AR"
+            ],
+            "expectedValue": "Lowest risk way to validate D2C demand ahead of the spring campaign.",
+            "relativeComplexity": "Low",
+            "estimatedTimeline": "4–5 weeks",
+            "dependencies": [
+              "Final product photos",
+              "Payment KYC approval"
+            ],
+            "potentialRisks": [
+              "Misses recurring revenue from subscriptions at launch."
+            ],
+            "supportingEvidence": "Aligns strictly with the £18k ceiling and 6-week deadline."
+          },
+          {
+            "id": "scope-market",
+            "key": "market-aligned",
+            "name": "B. Market-Aligned Product",
+            "subtitle": "Balanced D2C scope matching skincare buyer expectations",
+            "recommended": true,
+            "proposedCapabilities": [
+              "Everything in Lean MVP",
+              "Monthly replenishment subscriptions for top 5 SKUs + self-service skip/pause",
+              "PayPal + localized EU payment methods (subject to KYC)",
+              "EU duty/tax clarity banners + self-service return request form",
+              "Back-in-stock notifications & verified review skin-type tags"
+            ],
+            "excludedCapabilities": [
+              "Loyalty points (Phase 2)",
+              "Real-time undocumented ERP sync (interim CSV)",
+              "Native iOS/Android apps & AR"
+            ],
+            "expectedValue": "Matches competitive D2C skincare expectations and captures repeat LTV while protecting the spring launch.",
+            "relativeComplexity": "Medium",
+            "estimatedTimeline": "6 weeks",
+            "dependencies": [
+              "Operations CSV confirmation",
+              "EU VAT/IOSS details",
+              "Brand assets by Week 2"
+            ],
+            "potentialRisks": [
+              "Tight schedule margin if client assets or payment KYC slip."
+            ],
+            "supportingEvidence": "Directly addresses REQ-001 to REQ-004 and key competitor pain points."
+          },
+          {
+            "id": "scope-diff",
+            "key": "differentiated",
+            "name": "C. Differentiated Product",
+            "subtitle": "Full multi-channel vision requiring revised budget & timeline",
+            "proposedCapabilities": [
+              "Everything in Market-Aligned Product",
+              "Custom ERP middleware with real-time bi-directional inventory sync",
+              "Points-based loyalty & referral program",
+              "Native iOS & Android apps with push notifications",
+              "AR skin shade preview pilot"
+            ],
+            "excludedCapabilities": [
+              "None — covers full initial wish list"
+            ],
+            "expectedValue": "Delivers maximum differentiation and brand flagship experience.",
+            "relativeComplexity": "Very High",
+            "estimatedTimeline": "18–26 weeks",
+            "dependencies": [
+              "ERP vendor API consulting",
+              "3D/CV shade calibration assets",
+              "App Store/Play approvals"
+            ],
+            "potentialRisks": [
+              "Misses spring campaign by 3–4+ months",
+              "Budget likely 4–8× indicative £18k ceiling."
+            ],
+            "supportingEvidence": "Requires explicit executive sign-off to override current timeline/budget constraints."
+          }
+        ],
+        "selectedScopeKey": "market-aligned"
+      },
+      "scopeChanges": [
+        {
+          "id": "sc-1",
+          "projectId": "proj-aurelia-botanicals",
+          "sourceLabel": "Email from Maya — Wholesale B2B portal request",
+          "rawMessage": "Quick thought! Could we also add a password-protected wholesale portal so our 12 boutique stockists can place bulk net-30 invoice orders through the same site at launch? Oh, and we'd love a free gift-with-purchase banner for orders over £75.",
+          "createdAt": "2026-12-20T09:30:00.000Z",
+          "items": [
+            {
+              "id": "sci-1",
+              "changeType": "New requirement",
+              "title": "Password-protected B2B wholesale ordering portal with Net-30 invoicing",
+              "excerpt": "password-protected wholesale portal so our 12 boutique stockists can place bulk net-30 invoice orders",
+              "impactSummary": "Introduces separate pricing tiers, MOQs, manual invoice/credit approval, and customer group permissions.",
+              "timelineImpact": "+2 to 3 weeks (threatens 6-week launch)",
+              "complexityImpact": "High",
+              "decision": "Pending"
+            },
+            {
+              "id": "sci-2",
+              "changeType": "Scope expansion",
+              "title": "Free gift-with-purchase promotion over £75",
+              "excerpt": "free gift-with-purchase banner for orders over £75",
+              "relatedRequirementCode": "REQ-001",
+              "impactSummary": "Achievable via standard promo rules if inventory SKU is defined; minor cart UX tweak needed.",
+              "timelineImpact": "+1 to 2 days",
+              "complexityImpact": "Low",
+              "decision": "Pending"
+            },
+            {
+              "id": "sci-3",
+              "changeType": "New dependency",
+              "title": "Credit risk / invoice reconciliation workflow",
+              "excerpt": "net-30 invoice orders",
+              "relatedRequirementCode": "REQ-006",
+              "impactSummary": "Requires finance workflow for overdue Net-30 invoices and ERP tax-exemption handling.",
+              "timelineImpact": "Requires discovery",
+              "complexityImpact": "Medium–High",
+              "decision": "Pending"
+            }
+          ]
+        }
+      ],
+      "activity": [
+        {
+          "id": "act-1",
+          "projectId": "proj-aurelia-botanicals",
+          "timestamp": "2026-12-20T09:30:00.000Z",
+          "action": "Scope change analysed",
+          "detail": "Compared Maya's B2B wholesale email against approved Market-Aligned scope (3 items flagged).",
+          "category": "scope"
+        },
+        {
+          "id": "act-2",
+          "projectId": "proj-aurelia-botanicals",
+          "timestamp": "2026-12-19T16:40:00.000Z",
+          "action": "Client response recorded",
+          "detail": "REQ-002 marked Confirmed (SaaS admin preferred with 2 internal editors).",
+          "category": "clarification"
+        },
+        {
+          "id": "act-3",
+          "projectId": "proj-aurelia-botanicals",
+          "timestamp": "2026-12-19T11:00:00.000Z",
+          "action": "Clarification sent",
+          "detail": "Sent scope trade-off question (CLR-1) on native apps & AR vs. 6-week launch.",
+          "category": "clarification"
+        },
+        {
+          "id": "act-4",
+          "projectId": "proj-aurelia-botanicals",
+          "timestamp": "2026-12-18T14:15:00.000Z",
+          "action": "Initial analysis complete",
+          "detail": "Extracted 10 requirements, 3 ambiguities, 4 missing decisions, and 2 contradictions (demonstration mode).",
+          "category": "analysis"
+        }
+      ],
+      "finalBrief": {
+        "id": "brief-aurelia-v1",
+        "projectId": "proj-aurelia-botanicals",
+        "version": 1,
+        "updatedAt": "2026-12-20T09:30:00.000Z",
+        "sections": [
+          {
+            "id": "sec-overview",
+            "order": 1,
+            "title": "1. Project Overview",
+            "bucket": "general",
+            "content": "Aurelia Botanicals is requesting a direct-to-consumer e-commerce platform to replace wholesale-only distribution within a 6-week window and an indicative £18k budget. While the core web storefront scope (product catalogue, mobile UX, reviews, subscriptions for 5 SKUs, UK/EU shipping, self-service CMS) is coherent, the request also introduces high-complexity additions (undocumented real-time legacy ERP integration, native iOS/Android apps, and AR skin previews) that directly conflict with the stated timeline and budget."
+          },
+          {
+            "id": "sec-objective",
+            "order": 2,
+            "title": "2. Business & Project Objective",
+            "bucket": "general",
+            "content": "Launch a direct-to-consumer online retail storefront for Aurelia Botanicals to reduce dependency on wholesale boutique stockists and support recurring product sales ahead of the spring campaign."
+          },
+          {
+            "id": "sec-audience",
+            "order": 3,
+            "title": "3. Target Audience",
+            "bucket": "general",
+            "content": "End consumers purchasing skincare online in the UK and EU (client brief notes eco-conscious adults 25–45 in project metadata)."
+          },
+          {
+            "id": "sec-scope",
+            "order": 4,
+            "title": "4. Project Scope",
+            "bucket": "general",
+            "content": "Selected scope direction: B. Market-Aligned Product\n\nConfirmed & explicitly stated items: 2\nProvisional interpretations: 0\nUnresolved items pending clarification: 8\nExcluded / rejected items: 0"
+          },
+          {
+            "id": "sec-functional",
+            "order": 5,
+            "title": "5. Confirmed Functional Requirements",
+            "bucket": "confirmed",
+            "content": "• [REQ-001] D2C web storefront & mobile-first catalogue (Explicitly stated · Critical)\n  Responsive online store allowing customers to browse skincare products by skin concern, view ingredient lists, and read customer reviews."
+          },
+          {
+            "id": "sec-nonfunctional",
+            "order": 6,
+            "title": "6. Confirmed Non-Functional Requirements",
+            "bucket": "confirmed",
+            "content": "• [REQ-002] Self-service product & pricing management (Confirmed · High)\n  Non-technical admin interface enabling the internal team to create/update products, imagery, and pricing without developer intervention.\n  Decision: Confirmed: SaaS admin preferred over bespoke CMS to keep team self-sufficient."
+          },
+          {
+            "id": "sec-deliverables",
+            "order": 7,
+            "title": "7. Deliverables",
+            "bucket": "confirmed",
+            "content": "• Responsive web storefront (mobile-priority)\n• Product catalogue with skin concern filtering & ingredients\n• Checkout & payment processing\n• Subscription option for top 5 SKUs\n• Returns flow and automated UK/EU shipping calculation"
+          },
+          {
+            "id": "sec-design",
+            "order": 8,
+            "title": "8. Design & UX Expectations",
+            "bucket": "confirmed",
+            "content": "Design and UX guidelines are pending client brand asset confirmation."
+          },
+          {
+            "id": "sec-tech",
+            "order": 9,
+            "title": "9. Technical Constraints & Integrations",
+            "bucket": "confirmed",
+            "content": "• Requested launch timeline: 6 weeks (ahead of spring campaign).\n• Indicated budget ceiling: ~£18,000 total (qualified as 'ideally').\n• Shipping geography: United Kingdom and European Union.\n• Non-technical team must manage products and pricing independently."
+          },
+          {
+            "id": "sec-stakeholders",
+            "order": 10,
+            "title": "10. Stakeholder Responsibilities",
+            "bucket": "general",
+            "content": "• Maya (Head of Brand — request author) — specific sign-off duties not yet assigned.\n• Founder (referenced regarding quality expectations) — specific sign-off duties not yet assigned.\n• Operations Lead (manages legacy warehouse ERP) — specific sign-off duties not yet assigned.\n• Small internal content/merchandising team — specific sign-off duties not yet assigned."
+          },
+          {
+            "id": "sec-dependencies",
+            "order": 11,
+            "title": "11. Dependencies",
+            "bucket": "general",
+            "content": "• [REQ-003] Multi-method checkout & payment processing depends on: REQ-004\n• [REQ-004] Monthly replenishment subscriptions (top 5 SKUs) depends on: REQ-003\n• [REQ-005] Loyalty points program depends on: REQ-001, REQ-003\n• [REQ-006] Real-time legacy warehouse ERP integration depends on: REQ-008\n• [REQ-007] Native iOS & Android apps with AR skin shade previews depends on: REQ-008\n• [REQ-009] Automated UK & EU shipping and returns workflow depends on: REQ-006\n• [REQ-010] Client-supplied product photography & brand assets depends on: REQ-001"
+          },
+          {
+            "id": "sec-acceptance",
+            "order": 12,
+            "title": "12. Acceptance Criteria",
+            "bucket": "confirmed",
+            "content": "• [REQ-001] D2C web storefront & mobile-first catalogue:\n  - Shoppers can filter products by at least one skin concern tag.\n  - Each product page displays full ingredient list and customer reviews.\n\n• [REQ-002] Self-service product & pricing management:\n  - Internal editor can update product price and description in under 2 minutes without code changes."
+          },
+          {
+            "id": "sec-assumptions",
+            "order": 13,
+            "title": "13. Important Assumptions & Provisional Items",
+            "bucket": "provisional",
+            "content": "• [Assumption · Unvalidated] A single English-language storefront supporting GBP and EUR will satisfy the initial EU launch. — If incorrect: Adding multi-language translation, legal pages, and localized SEO could add 2–3 weeks and translation costs.\n\n• [Assumption · Unvalidated] Batch CSV/SFTP order & inventory sync can act as an interim bridge if the legacy ERP lacks an API. — If incorrect: If the warehouse strictly requires real-time API dispatch on day one, launch must slip past 6 weeks.\n\n• [Assumption · Unvalidated] Standard SaaS commerce infrastructure (e.g., Shopify) is acceptable rather than a fully custom codebase. — If incorrect: A bespoke backend would exceed the £18k budget and 6-week timeline."
+          },
+          {
+            "id": "sec-outstanding",
+            "order": 14,
+            "title": "14. Outstanding Questions & Unresolved Decisions",
+            "bucket": "unresolved",
+            "content": "• [Unresolved · REQ-003 · Ambiguous] Multi-method checkout & payment processing — 'Whatever payment methods people expect nowadays' leaves card, Apple Pay/Google Pay, PayPal, BNPL (Klarna/Clearpay), and EU bank methods unspecified.\n\n• [Unresolved · REQ-004 · Needs clarification] Monthly replenishment subscriptions (top 5 SKUs) — SKU count and monthly cadence are stated, but pause/skip/cancel rules, discount %, failed-payment dunning, and frequency flexibility are undefined.\n\n• [Unresolved · REQ-005 · Needs clarification] Loyalty points program — Client has not decided whether loyalty belongs in launch MVP or Phase 2.\n\n• [Unresolved · REQ-006 · Contradictory] Real-time legacy warehouse ERP integration — Conflicts with the 6-week launch deadline and £18k lean budget because no API documentation exists yet.\n\n• [Unresolved · REQ-007 · Contradictory] Native iOS & Android apps with AR skin shade previews — Must be explicitly resolved with the founder and Maya: defer to Phase 2/3 or dramatically revise budget & timeline.\n\n• [Unresolved · REQ-008 · Contradictory] 6-week spring campaign launch & £18k budget — Conflict exists between the fixed 6-week / £18k ceiling and the simultaneous request for ERP real-time sync, native apps, and AR previews.\n\n• [Unresolved · REQ-009 · Missing information] Automated UK & EU shipping and returns workflow — No courier, rate rules, free-shipping threshold, EU VAT/IOSS approach, or return window/cost policy have been provided.\n\n• [Unresolved · REQ-010 · Needs clarification] Client-supplied product photography & brand assets — 'Soon' does not establish a firm delivery date, image format/aspect ratio, or whether copywriting and ingredient tables are ready.\n\n• [Question · Critical] To protect the 6-week spring campaign launch and ~£18k budget, can we launch with a mobile-first web storefront first and move native iOS/Android apps and AR skin previews to Phase 2?\n\n• [Question · Critical] What system is your legacy warehouse ERP, and does your Operations Lead have any documentation or export capability (CSV, SFTP, API, webhook)?\n\n• [Question · Critical] Which payment methods must be live on day one for UK and EU shoppers?\n\n• [Question · High] Are you already registered for EU IOSS/VAT, and what return policy should customers see (e.g., 30-day returns, free vs customer-paid postage, unopened cosmetics)?"
+          },
+          {
+            "id": "sec-exclusions",
+            "order": 15,
+            "title": "15. Exclusions & Deferred Features",
+            "bucket": "excluded",
+            "content": "• [Deferred / Not Recommended] Native iOS/Android apps & AR skin shade previews (Launch Phase) — Severe mismatch with 6-week deadline and £18k indicative budget."
+          },
+          {
+            "id": "sec-history",
+            "order": 16,
+            "title": "16. Relevant Decisions & History",
+            "bucket": "general",
+            "content": "• Who on your team will manage products and pricing after launch, and are you comfortable using an established SaaS commerce admin (e.g., Shopify) rather than a custom-built backend?\n  Response: Yes, two people from our brand team will manage products and prices weekly. A clean SaaS admin like Shopify is strongly preferred—we don't want to maintain custom software. (Confirmed)"
+          }
+        ]
+      }
+    }
+  ],
+  "activeProjectId": "proj-26d16618"
+}
